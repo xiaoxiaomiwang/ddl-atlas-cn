@@ -16216,12 +16216,18 @@
     "category": "CT",
     "rank": "B",
     "year": 2027,
-    "link": "https://computationalcomplexity.org/",
+    "link": "https://computationalcomplexity.org/Archive/2027/cfp.html",
     "timezone": "AoE",
     "conferenceDate": "July 19-22, 2027",
     "conferenceStart": "2027-07-19",
     "place": "Seattle, Washington, USA",
-    "timeline": [],
+    "timeline": [
+      {
+        "date": "2027-02-05",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
     "acceptRates": [
       {
         "year": 2026,
@@ -31007,20 +31013,20 @@
     "projectedFrom": 2027
   },
   {
-    "id": "ccc26-2028p",
+    "id": "ccc27-2028p",
     "title": "CCC",
     "description": "Computational Complexity Conference",
     "category": "CT",
     "rank": "B",
     "year": 2028,
-    "link": "https://computationalcomplexity.org/Archive/2026/cfp.html",
+    "link": "https://computationalcomplexity.org/Archive/2027/cfp.html",
     "timezone": "AoE",
-    "conferenceDate": "August 3-6, 2028",
-    "conferenceStart": "2028-08-03",
-    "place": "Lisbon, Portugal",
+    "conferenceDate": "July 19-22, 2028",
+    "conferenceStart": "2028-07-19",
+    "place": "Seattle, Washington, USA",
     "timeline": [
       {
-        "date": "2028-02-06",
+        "date": "2028-02-05",
         "abstractDate": "",
         "comment": ""
       }
@@ -31052,7 +31058,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "cccg2026-2028p",
@@ -45214,6 +45220,54 @@
       }
     ],
     "acceptRates": [],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "ccc27-2029p",
+    "title": "CCC",
+    "description": "Computational Complexity Conference",
+    "category": "CT",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://computationalcomplexity.org/Archive/2027/cfp.html",
+    "timezone": "AoE",
+    "conferenceDate": "July 19-22, 2029",
+    "conferenceStart": "2029-07-19",
+    "place": "Seattle, Washington, USA",
+    "timeline": [
+      {
+        "date": "2029-02-05",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2026,
+        "rate": 33.9,
+        "submitted": 124,
+        "accepted": 42
+      },
+      {
+        "year": 2025,
+        "rate": 39.6,
+        "submitted": 91,
+        "accepted": 36
+      },
+      {
+        "year": 2024,
+        "rate": 34.3,
+        "submitted": 105,
+        "accepted": 36
+      },
+      {
+        "year": 2023,
+        "rate": 48.6,
+        "submitted": 74,
+        "accepted": 36
+      }
+    ],
     "projected": true,
     "projectedFrom": 2027
   },
