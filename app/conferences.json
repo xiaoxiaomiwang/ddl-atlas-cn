@@ -26944,21 +26944,21 @@
     "projectedFrom": 2026
   },
   {
-    "id": "sat26-2027p",
+    "id": "sat27",
     "title": "SAT",
     "description": "International Conference on Theory and Applications of Satisfiability Testing",
     "category": "CT",
     "rank": "B",
     "year": 2027,
-    "link": "https://satisfiability.org/SAT26/",
+    "link": "https://satisfiability.org/SAT27/",
     "timezone": "AoE",
-    "conferenceDate": "July 20 - July 23, 2027",
-    "conferenceStart": "2027-07-20",
-    "place": "Lisbon, Portugal",
+    "conferenceDate": "July 5-9, 2027",
+    "conferenceStart": "2027-07-05",
+    "place": "Barcelona, Spain",
     "timeline": [
       {
-        "date": "2027-03-10",
-        "abstractDate": "2027-03-02",
+        "date": "2027-02-22",
+        "abstractDate": "2027-02-15",
         "comment": ""
       }
     ],
@@ -26987,9 +26987,7 @@
         "submitted": 67,
         "accepted": 30
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "satml27",
@@ -42037,21 +42035,21 @@
     "projectedFrom": 2026
   },
   {
-    "id": "sat26-2028p",
+    "id": "sat27-2028p",
     "title": "SAT",
     "description": "International Conference on Theory and Applications of Satisfiability Testing",
     "category": "CT",
     "rank": "B",
     "year": 2028,
-    "link": "https://satisfiability.org/SAT26/",
+    "link": "https://satisfiability.org/SAT27/",
     "timezone": "AoE",
-    "conferenceDate": "July 20 - July 23, 2028",
-    "conferenceStart": "2028-07-20",
-    "place": "Lisbon, Portugal",
+    "conferenceDate": "July 5-9, 2028",
+    "conferenceStart": "2028-07-05",
+    "place": "Barcelona, Spain",
     "timeline": [
       {
-        "date": "2028-03-10",
-        "abstractDate": "2028-03-02",
+        "date": "2028-02-22",
+        "abstractDate": "2028-02-15",
         "comment": ""
       }
     ],
@@ -42082,7 +42080,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "satml27-2028p",
@@ -51714,6 +51712,54 @@
         "rate": 27.1,
         "submitted": 207,
         "accepted": 56
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "sat27-2029p",
+    "title": "SAT",
+    "description": "International Conference on Theory and Applications of Satisfiability Testing",
+    "category": "CT",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://satisfiability.org/SAT27/",
+    "timezone": "AoE",
+    "conferenceDate": "July 5-9, 2029",
+    "conferenceStart": "2029-07-05",
+    "place": "Barcelona, Spain",
+    "timeline": [
+      {
+        "date": "2029-02-22",
+        "abstractDate": "2029-02-15",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2026,
+        "rate": 43.2,
+        "submitted": 95,
+        "accepted": 41
+      },
+      {
+        "year": 2025,
+        "rate": 39.0,
+        "submitted": 77,
+        "accepted": 30
+      },
+      {
+        "year": 2024,
+        "rate": 40.0,
+        "submitted": 70,
+        "accepted": 28
+      },
+      {
+        "year": 2023,
+        "rate": 44.8,
+        "submitted": 67,
+        "accepted": 30
       }
     ],
     "projected": true,
