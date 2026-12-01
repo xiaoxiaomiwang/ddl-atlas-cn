@@ -27221,15 +27221,15 @@
     "rank": "B",
     "year": 2027,
     "link": "https://secon2027.ieee-secon.org/",
-    "timezone": "UTC-5",
+    "timezone": "AoE",
     "conferenceDate": "May 5-7, 2027",
     "conferenceStart": "2027-05-05",
     "place": "Lisbon, Portugal",
     "timeline": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-22",
         "abstractDate": "",
-        "comment": "Acceptance results: February 15 (date-only; AoE end-of-day default converted to UTC-5)."
+        "comment": ""
       }
     ],
     "acceptRates": [
@@ -42318,15 +42318,15 @@
     "rank": "B",
     "year": 2028,
     "link": "https://secon2027.ieee-secon.org/",
-    "timezone": "UTC-5",
+    "timezone": "AoE",
     "conferenceDate": "May 5-7, 2028",
     "conferenceStart": "2028-05-05",
     "place": "Lisbon, Portugal",
     "timeline": [
       {
-        "date": "2027-11-30",
+        "date": "2027-12-22",
         "abstractDate": "",
-        "comment": "Acceptance results: February 15 (date-only; AoE end-of-day default converted to UTC-5)."
+        "comment": ""
       }
     ],
     "acceptRates": [
@@ -51869,15 +51869,15 @@
     "rank": "B",
     "year": 2029,
     "link": "https://secon2027.ieee-secon.org/",
-    "timezone": "UTC-5",
+    "timezone": "AoE",
     "conferenceDate": "May 5-7, 2029",
     "conferenceStart": "2029-05-05",
     "place": "Lisbon, Portugal",
     "timeline": [
       {
-        "date": "2028-11-30",
+        "date": "2028-12-22",
         "abstractDate": "",
-        "comment": "Acceptance results: February 15 (date-only; AoE end-of-day default converted to UTC-5)."
+        "comment": ""
       }
     ],
     "acceptRates": [
