@@ -17319,7 +17319,7 @@
         "comment": "Round 1"
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-15",
         "abstractDate": "",
         "comment": "Round 2"
       }
@@ -19831,6 +19831,32 @@
         "accepted": 97
       }
     ]
+  },
+  {
+    "id": "ftc27",
+    "title": "FTC",
+    "description": "Future Technologies Conference",
+    "category": "MX",
+    "rank": "N",
+    "year": 2027,
+    "link": "https://saiconference.com/FTC",
+    "timezone": "AoE",
+    "conferenceDate": "October 14-15, 2027",
+    "conferenceStart": "2027-10-14",
+    "place": "Nice, France",
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "abstractDate": "",
+        "comment": "Round 1"
+      },
+      {
+        "date": "2027-01-15",
+        "abstractDate": "",
+        "comment": "Round 2"
+      }
+    ],
+    "acceptRates": []
   },
   {
     "id": "gecco27",
@@ -23915,12 +23941,12 @@
     "place": "Amsterdam, Netherlands",
     "timeline": [
       {
-        "date": "2026-11-15",
+        "date": "2026-11-01",
         "abstractDate": "",
         "comment": "Round 1"
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-15",
         "abstractDate": "",
         "comment": "Round 2"
       }
@@ -24308,11 +24334,17 @@
     "rank": "B",
     "year": 2027,
     "link": "https://conferences.miccai.org/2027/en/",
-    "timezone": "UTC-8",
-    "conferenceDate": "September 26 - October 1, 2027",
-    "conferenceStart": "2027-09-26",
+    "timezone": "PT",
+    "conferenceDate": "September 28-30, 2027",
+    "conferenceStart": "2027-09-28",
     "place": "Auckland, New Zealand",
-    "timeline": [],
+    "timeline": [
+      {
+        "date": "2027-02-25",
+        "abstractDate": "2027-02-11",
+        "comment": ""
+      }
+    ],
     "acceptRates": [
       {
         "year": 2026,
@@ -26802,7 +26834,7 @@
         "comment": "Round 1"
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-15",
         "abstractDate": "",
         "comment": "Round 2"
       }
@@ -32142,7 +32174,7 @@
         "comment": "Round 1"
       },
       {
-        "date": "2027-12-01",
+        "date": "2027-12-15",
         "abstractDate": "",
         "comment": "Round 2"
       }
@@ -34763,6 +34795,34 @@
         "accepted": 97
       }
     ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "ftc27-2028p",
+    "title": "FTC",
+    "description": "Future Technologies Conference",
+    "category": "MX",
+    "rank": "N",
+    "year": 2028,
+    "link": "https://saiconference.com/FTC",
+    "timezone": "AoE",
+    "conferenceDate": "October 14-15, 2028",
+    "conferenceStart": "2028-10-14",
+    "place": "Nice, France",
+    "timeline": [
+      {
+        "date": "2027-12-15",
+        "abstractDate": "",
+        "comment": "Round 1"
+      },
+      {
+        "date": "2028-01-15",
+        "abstractDate": "",
+        "comment": "Round 2"
+      }
+    ],
+    "acceptRates": [],
     "projected": true,
     "projectedFrom": 2027
   },
@@ -38877,12 +38937,12 @@
     "place": "Amsterdam, Netherlands",
     "timeline": [
       {
-        "date": "2027-11-15",
+        "date": "2027-11-01",
         "abstractDate": "",
         "comment": "Round 1"
       },
       {
-        "date": "2027-12-01",
+        "date": "2027-12-15",
         "abstractDate": "",
         "comment": "Round 2"
       }
@@ -41887,7 +41947,7 @@
         "comment": "Round 1"
       },
       {
-        "date": "2027-12-01",
+        "date": "2027-12-15",
         "abstractDate": "",
         "comment": "Round 2"
       }
@@ -45854,7 +45914,7 @@
         "comment": "Round 1"
       },
       {
-        "date": "2028-12-01",
+        "date": "2028-12-15",
         "abstractDate": "",
         "comment": "Round 2"
       }
@@ -47416,6 +47476,34 @@
         "accepted": 97
       }
     ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "ftc27-2029p",
+    "title": "FTC",
+    "description": "Future Technologies Conference",
+    "category": "MX",
+    "rank": "N",
+    "year": 2029,
+    "link": "https://saiconference.com/FTC",
+    "timezone": "AoE",
+    "conferenceDate": "October 14-15, 2029",
+    "conferenceStart": "2029-10-14",
+    "place": "Nice, France",
+    "timeline": [
+      {
+        "date": "2028-12-15",
+        "abstractDate": "",
+        "comment": "Round 1"
+      },
+      {
+        "date": "2029-01-15",
+        "abstractDate": "",
+        "comment": "Round 2"
+      }
+    ],
+    "acceptRates": [],
     "projected": true,
     "projectedFrom": 2027
   },
@@ -49926,12 +50014,12 @@
     "place": "Amsterdam, Netherlands",
     "timeline": [
       {
-        "date": "2028-11-15",
+        "date": "2028-11-01",
         "abstractDate": "",
         "comment": "Round 1"
       },
       {
-        "date": "2028-12-01",
+        "date": "2028-12-15",
         "abstractDate": "",
         "comment": "Round 2"
       }
@@ -50109,6 +50197,54 @@
         "rate": 30.5,
         "submitted": 59,
         "accepted": 18
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "miccai27-2029p",
+    "title": "MICCAI",
+    "description": "International Conference on Medical Image Computing and Computer Assisted Intervention",
+    "category": "MX",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://conferences.miccai.org/2027/en/",
+    "timezone": "PT",
+    "conferenceDate": "September 28-30, 2029",
+    "conferenceStart": "2029-09-28",
+    "place": "Auckland, New Zealand",
+    "timeline": [
+      {
+        "date": "2029-02-25",
+        "abstractDate": "2029-02-11",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2026,
+        "rate": 26.5,
+        "submitted": 4402,
+        "accepted": 1167
+      },
+      {
+        "year": 2025,
+        "rate": 29.8,
+        "submitted": 3447,
+        "accepted": 1027
+      },
+      {
+        "year": 2024,
+        "rate": 30.8,
+        "submitted": 2781,
+        "accepted": 857
+      },
+      {
+        "year": 2023,
+        "rate": 32.4,
+        "submitted": 2250,
+        "accepted": 730
       }
     ],
     "projected": true,
@@ -51618,7 +51754,7 @@
         "comment": "Round 1"
       },
       {
-        "date": "2028-12-01",
+        "date": "2028-12-15",
         "abstractDate": "",
         "comment": "Round 2"
       }
