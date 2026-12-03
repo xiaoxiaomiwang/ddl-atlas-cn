@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T16:13:41Z",
-    "targetCount": 163,
-    "scrapedCount": 38
+    "generatedAt": "2026-12-03T18:15:20Z",
+    "targetCount": 164,
+    "scrapedCount": 40
   },
   "conferences": {
     "FOCS-2026": {
@@ -19,17 +19,6 @@
           "label": "Paper notification",
           "type": "result",
           "source": "https://sanjeevkhanna.org/FOCS2026_CFP.html"
-        }
-      ]
-    },
-    "IEEE VIS-2026": {
-      "source": "https://ieeevis.org/year/2026/info/call-participation/shortpapers",
-      "events": [
-        {
-          "date": "2026-06-17",
-          "label": "(no separate abstract deadline) on PCS Not",
-          "type": "result",
-          "source": "https://ieeevis.org/year/2026/info/call-participation/shortpapers"
         }
       ]
     },
@@ -139,6 +128,17 @@
         }
       ]
     },
+    "IEEE VIS-2026": {
+      "source": "https://ieeevis.org/year/2026/info/call-participation/shortpapers",
+      "events": [
+        {
+          "date": "2026-06-17",
+          "label": "(no separate abstract deadline) on PCS Not",
+          "type": "result",
+          "source": "https://ieeevis.org/year/2026/info/call-participation/shortpapers"
+        }
+      ]
+    },
     "SOSP-2026": {
       "source": "https://sigops.org/s/conferences/sosp/2026/cfp.html",
       "events": [
@@ -209,35 +209,6 @@
         }
       ]
     },
-    "UIST-2026": {
-      "source": "https://uist.acm.org/2026/cfp",
-      "events": [
-        {
-          "date": "2026-08-07",
-          "label": "Acceptance notification Friday,",
-          "type": "result",
-          "source": "https://uist.acm.org/2026/cfp"
-        },
-        {
-          "date": "2026-08-08",
-          "label": "Acceptance notification Friday,",
-          "type": "result",
-          "source": "https://uist.acm.org/2026/cfp"
-        },
-        {
-          "date": "2026-08-14",
-          "label": "Acceptance notification Friday,",
-          "type": "result",
-          "source": "https://uist.acm.org/2026/cfp"
-        },
-        {
-          "date": "2026-08-21",
-          "label": "Camera-ready versions due Friday,",
-          "type": "camera",
-          "source": "https://uist.acm.org/2026/cfp"
-        }
-      ]
-    },
     "RTSS-2026": {
       "source": "https://2026.rtss.org/",
       "events": [
@@ -285,6 +256,35 @@
         }
       ]
     },
+    "UIST-2026": {
+      "source": "https://uist.acm.org/2026/cfp",
+      "events": [
+        {
+          "date": "2026-08-07",
+          "label": "Acceptance notification Friday,",
+          "type": "result",
+          "source": "https://uist.acm.org/2026/cfp"
+        },
+        {
+          "date": "2026-08-08",
+          "label": "Acceptance notification Friday,",
+          "type": "result",
+          "source": "https://uist.acm.org/2026/cfp"
+        },
+        {
+          "date": "2026-08-14",
+          "label": "Acceptance notification Friday,",
+          "type": "result",
+          "source": "https://uist.acm.org/2026/cfp"
+        },
+        {
+          "date": "2026-08-21",
+          "label": "Camera-ready versions due Friday,",
+          "type": "camera",
+          "source": "https://uist.acm.org/2026/cfp"
+        }
+      ]
+    },
     "UbiComp/ISWC-2026": {
       "source": "https://www.ubicomp.org/ubicomp-iswc-2026/author/",
       "events": [
@@ -328,6 +328,35 @@
           "label": "ACM FAQ which describes in what situations",
           "type": "camera",
           "source": "https://conf.researchr.org/track/issta-2026/issta-2026-research-papers"
+        }
+      ]
+    },
+    "OOPSLA-2026": {
+      "source": "https://2026.splashcon.org/track/oopsla-2026",
+      "events": [
+        {
+          "date": "2026-05-22",
+          "label": "Author Notification (Round 2) Tue 19 - Fri",
+          "type": "result",
+          "source": "https://2026.splashcon.org/track/oopsla-2026"
+        },
+        {
+          "date": "2026-06-10",
+          "label": "Revision Due (Round 2) Wed",
+          "type": "rebuttal",
+          "source": "https://2026.splashcon.org/track/oopsla-2026"
+        },
+        {
+          "date": "2026-07-21",
+          "label": "Author Notification Revision (Round 2) Tue",
+          "type": "result",
+          "source": "https://2026.splashcon.org/track/oopsla-2026"
+        },
+        {
+          "date": "2026-08-07",
+          "label": "Camera Ready (Round 2) Fri",
+          "type": "camera",
+          "source": "https://2026.splashcon.org/track/oopsla-2026"
         }
       ]
     },
@@ -386,35 +415,6 @@
           "label": "Notification —",
           "type": "result",
           "source": "https://www.asplos-conference.org/asplos2027/cfp/"
-        }
-      ]
-    },
-    "OOPSLA-2026": {
-      "source": "https://2026.splashcon.org/track/oopsla-2026",
-      "events": [
-        {
-          "date": "2026-05-22",
-          "label": "Author Notification (Round 2) Tue 19 - Fri",
-          "type": "result",
-          "source": "https://2026.splashcon.org/track/oopsla-2026"
-        },
-        {
-          "date": "2026-06-10",
-          "label": "Revision Due (Round 2) Wed",
-          "type": "rebuttal",
-          "source": "https://2026.splashcon.org/track/oopsla-2026"
-        },
-        {
-          "date": "2026-07-21",
-          "label": "Author Notification Revision (Round 2) Tue",
-          "type": "result",
-          "source": "https://2026.splashcon.org/track/oopsla-2026"
-        },
-        {
-          "date": "2026-08-07",
-          "label": "Camera Ready (Round 2) Fri",
-          "type": "camera",
-          "source": "https://2026.splashcon.org/track/oopsla-2026"
         }
       ]
     },
@@ -477,32 +477,32 @@
         }
       ]
     },
-    "CVPR-2027": {
-      "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+    "DAC-2027": {
+      "source": "https://dac.com/2027/program/research-manuscript-submissions",
       "events": [
         {
-          "date": "2027-02-01",
-          "label": "Emergency reviewers assigned Jan 12 '27 Em",
-          "type": "rebuttal",
-          "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
+          "date": "2026-11-18",
+          "label": "A submitter must enter the names, affiliat",
+          "type": "submission",
+          "source": "https://dac.com/2027/program/research-manuscript-submissions"
         },
         {
-          "date": "2027-02-05",
-          "label": "Reviews due Jan 08 '27 Reviewer responses ",
-          "type": "rebuttal",
-          "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
+          "date": "2026-11-18",
+          "label": "Abstract Submission Deadline (5 PM PST)",
+          "type": "abstract",
+          "source": "https://dac.com/2027/program/research-manuscript-submissions"
         },
         {
-          "date": "2027-02-11",
-          "label": "Author rebuttals due Feb 01 '27 Final revi",
-          "type": "rebuttal",
-          "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
+          "date": "2027-02-22",
+          "label": "Manuscript Submission Deadline (5 PM PST)",
+          "type": "submission",
+          "source": "https://dac.com/2027/program/research-manuscript-submissions"
         },
         {
-          "date": "2027-02-19",
-          "label": "Final meta-reviews and AC decisions due Fe",
+          "date": "2027-03-22",
+          "label": "Accept/Reject Notifications Sent",
           "type": "result",
-          "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
+          "source": "https://dac.com/2027/program/research-manuscript-submissions"
         }
       ]
     },
@@ -547,32 +547,54 @@
         }
       ]
     },
-    "DAC-2027": {
-      "source": "https://dac.com/2027/program/research-manuscript-submissions",
+    "CVPR-2027": {
+      "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
       "events": [
         {
-          "date": "2026-11-18",
-          "label": "A submitter must enter the names, affiliat",
-          "type": "submission",
-          "source": "https://dac.com/2027/program/research-manuscript-submissions"
+          "date": "2027-02-01",
+          "label": "Emergency reviewers assigned Jan 12 '27 Em",
+          "type": "rebuttal",
+          "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
         },
         {
-          "date": "2026-11-18",
-          "label": "Abstract Submission Deadline (5 PM PST)",
-          "type": "abstract",
-          "source": "https://dac.com/2027/program/research-manuscript-submissions"
+          "date": "2027-02-05",
+          "label": "Reviews due Jan 08 '27 Reviewer responses ",
+          "type": "rebuttal",
+          "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
         },
         {
-          "date": "2027-02-22",
-          "label": "Manuscript Submission Deadline (5 PM PST)",
-          "type": "submission",
-          "source": "https://dac.com/2027/program/research-manuscript-submissions"
+          "date": "2027-02-11",
+          "label": "Author rebuttals due Feb 01 '27 Final revi",
+          "type": "rebuttal",
+          "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
         },
         {
-          "date": "2027-03-22",
-          "label": "Accept/Reject Notifications Sent",
+          "date": "2027-02-19",
+          "label": "Final meta-reviews and AC decisions due Fe",
           "type": "result",
-          "source": "https://dac.com/2027/program/research-manuscript-submissions"
+          "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
+        }
+      ]
+    },
+    "FM-2027": {
+      "source": "https://www.fmeurope.org/book-review/",
+      "events": [
+        {
+          "date": "2026-06-10",
+          "label": "FME Book Review Committee Formal Methods E",
+          "type": "result",
+          "source": "https://www.fmeurope.org/book-review/"
+        }
+      ]
+    },
+    "ICCV-2027": {
+      "source": "https://iccv.thecvf.com/Conferences/2027/CallForWorkshops",
+      "events": [
+        {
+          "date": "2027-03-24",
+          "label": "Notification of acceptance: (Wednesday)",
+          "type": "result",
+          "source": "https://iccv.thecvf.com/Conferences/2027/CallForWorkshops"
         }
       ]
     },
@@ -611,68 +633,6 @@
         }
       ]
     },
-    "ICCV-2027": {
-      "source": "https://iccv.thecvf.com/Conferences/2027/CallForWorkshops",
-      "events": [
-        {
-          "date": "2027-03-24",
-          "label": "Notification of acceptance: (Wednesday)",
-          "type": "result",
-          "source": "https://iccv.thecvf.com/Conferences/2027/CallForWorkshops"
-        }
-      ]
-    },
-    "ICLR-2027": {
-      "source": "https://iclr.cc/Conferences/2027/CallForPapers",
-      "events": [
-        {
-          "date": "2026-11-05",
-          "label": "Reviews released",
-          "type": "rebuttal",
-          "source": "https://iclr.cc/Conferences/2027/CallForPapers"
-        },
-        {
-          "date": "2026-12-16",
-          "label": "Final decisions ",
-          "type": "result",
-          "source": "https://iclr.cc/Conferences/2027/CallForPapers"
-        }
-      ]
-    },
-    "ICML-2027": {
-      "source": "https://icml.cc/Conferences/2027/CallForPapers",
-      "events": [
-        {
-          "date": "2027-01-14",
-          "label": "Abstract submission deadline: 11:59 PM AOE",
-          "type": "abstract",
-          "source": "https://icml.cc/Conferences/2027/CallForPapers"
-        },
-        {
-          "date": "2027-01-22",
-          "label": "Full paper submission deadline: 11:59 PM A",
-          "type": "submission",
-          "source": "https://icml.cc/Conferences/2027/CallForPapers"
-        },
-        {
-          "date": "2027-05-03",
-          "label": "with a short justification. All other pape",
-          "type": "result",
-          "source": "https://icml.cc/Conferences/2027/CallForPapers"
-        }
-      ]
-    },
-    "FM-2027": {
-      "source": "https://www.fmeurope.org/book-review/",
-      "events": [
-        {
-          "date": "2026-06-10",
-          "label": "FME Book Review Committee Formal Methods E",
-          "type": "result",
-          "source": "https://www.fmeurope.org/book-review/"
-        }
-      ]
-    },
     "CHI-2027": {
       "source": "https://chi2027.acm.org/",
       "events": [
@@ -684,7 +644,7 @@
         },
         {
           "date": "2026-12-04",
-          "label": "01 Days 19 Hours 47 Minutes 00 Seconds The",
+          "label": "00 Days 17 Hours 45 Minutes 10 Seconds The",
           "type": "submission",
           "source": "https://chi2027.acm.org/"
         },
@@ -711,6 +671,23 @@
           "label": "Notification Posters",
           "type": "result",
           "source": "https://chi2027.acm.org/"
+        }
+      ]
+    },
+    "ICLR-2027": {
+      "source": "https://iclr.cc/Conferences/2027/CallForPapers",
+      "events": [
+        {
+          "date": "2026-11-05",
+          "label": "Reviews released",
+          "type": "rebuttal",
+          "source": "https://iclr.cc/Conferences/2027/CallForPapers"
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Final decisions ",
+          "type": "result",
+          "source": "https://iclr.cc/Conferences/2027/CallForPapers"
         }
       ]
     },
@@ -746,6 +723,29 @@
           "label": "ISCA 2027: Home ISCA 2027 Submit Work Subm",
           "type": "submission",
           "source": "https://iscaconf.org/isca2027/"
+        }
+      ]
+    },
+    "ICML-2027": {
+      "source": "https://icml.cc/Conferences/2027/CallForPapers",
+      "events": [
+        {
+          "date": "2027-01-14",
+          "label": "Abstract submission deadline: 11:59 PM AOE",
+          "type": "abstract",
+          "source": "https://icml.cc/Conferences/2027/CallForPapers"
+        },
+        {
+          "date": "2027-01-22",
+          "label": "Full paper submission deadline: 11:59 PM A",
+          "type": "submission",
+          "source": "https://icml.cc/Conferences/2027/CallForPapers"
+        },
+        {
+          "date": "2027-05-03",
+          "label": "with a short justification. All other pape",
+          "type": "result",
+          "source": "https://icml.cc/Conferences/2027/CallForPapers"
         }
       ]
     },
@@ -848,6 +848,81 @@
         }
       ]
     },
+    "INFOCOM-2027": {
+      "source": "https://infocom2027.ieee-infocom.org/call-papers",
+      "events": [
+        {
+          "date": "2026-07-24",
+          "label": "IEEE INFOCOM is a top-ranked conference on",
+          "type": "abstract",
+          "source": "https://infocom2027.ieee-infocom.org/call-papers"
+        },
+        {
+          "date": "2026-07-31",
+          "label": "Full Paper Due: Friday, (11:59 p.m. AOE)",
+          "type": "submission",
+          "source": "https://infocom2027.ieee-infocom.org/call-papers"
+        },
+        {
+          "date": "2026-10-09",
+          "label": "Early-Reject Notification: Friday,",
+          "type": "result",
+          "source": "https://infocom2027.ieee-infocom.org/call-papers"
+        },
+        {
+          "date": "2026-12-08",
+          "label": "Acceptance Notification: Tuesday,",
+          "type": "result",
+          "source": "https://infocom2027.ieee-infocom.org/call-papers"
+        }
+      ]
+    },
+    "OOPSLA-2027": {
+      "source": "https://2027.splashcon.org/track/splashoopsla2027",
+      "events": [
+        {
+          "date": "2027-07-02",
+          "label": "Author Response (Round 2) Fri",
+          "type": "rebuttal",
+          "source": "https://2027.splashcon.org/track/splashoopsla2027"
+        },
+        {
+          "date": "2027-07-30",
+          "label": "Author Notification (Round 2) Fri",
+          "type": "result",
+          "source": "https://2027.splashcon.org/track/splashoopsla2027"
+        },
+        {
+          "date": "2027-08-27",
+          "label": "Author Notification (Round 2) Fri",
+          "type": "result",
+          "source": "https://2027.splashcon.org/track/splashoopsla2027"
+        }
+      ]
+    },
+    "OSDI-2027": {
+      "source": "https://www.usenix.org/conference/osdi27/call-for-papers",
+      "events": [
+        {
+          "date": "2026-12-08",
+          "label": "Complete paper submissions due: Tuesday, ,",
+          "type": "submission",
+          "source": "https://www.usenix.org/conference/osdi27/call-for-papers"
+        },
+        {
+          "date": "2027-03-16",
+          "label": "Notification to authors: Tuesday,",
+          "type": "result",
+          "source": "https://www.usenix.org/conference/osdi27/call-for-papers"
+        },
+        {
+          "date": "2027-06-03",
+          "label": "Final papers due: Thursday,",
+          "type": "camera",
+          "source": "https://www.usenix.org/conference/osdi27/call-for-papers"
+        }
+      ]
+    },
     "NSDI-2027": {
       "source": "https://www.usenix.org/conference/nsdi27/call-for-artifacts",
       "events": [
@@ -883,49 +958,26 @@
         }
       ]
     },
-    "OSDI-2027": {
-      "source": "https://www.usenix.org/conference/osdi27/call-for-papers",
+    "PLDI-2027": {
+      "source": "https://pldi27.sigplan.org/dates",
       "events": [
         {
-          "date": "2026-12-08",
-          "label": "Complete paper submissions due: Tuesday, ,",
-          "type": "submission",
-          "source": "https://www.usenix.org/conference/osdi27/call-for-papers"
-        },
-        {
-          "date": "2027-03-16",
-          "label": "Notification to authors: Tuesday,",
-          "type": "result",
-          "source": "https://www.usenix.org/conference/osdi27/call-for-papers"
-        },
-        {
-          "date": "2027-06-03",
-          "label": "Final papers due: Thursday,",
-          "type": "camera",
-          "source": "https://www.usenix.org/conference/osdi27/call-for-papers"
-        }
-      ]
-    },
-    "OOPSLA-2027": {
-      "source": "https://2027.splashcon.org/track/splashoopsla2027",
-      "events": [
-        {
-          "date": "2027-07-02",
-          "label": "Author Response (Round 2) Fri",
+          "date": "2027-03-04",
+          "label": "PLDI Research Papers Author response perio",
           "type": "rebuttal",
-          "source": "https://2027.splashcon.org/track/splashoopsla2027"
+          "source": "https://pldi27.sigplan.org/dates"
         },
         {
-          "date": "2027-07-30",
-          "label": "Author Notification (Round 2) Fri",
+          "date": "2027-03-23",
+          "label": "PLDI Research Papers Author notification T",
           "type": "result",
-          "source": "https://2027.splashcon.org/track/splashoopsla2027"
+          "source": "https://pldi27.sigplan.org/dates"
         },
         {
-          "date": "2027-08-27",
-          "label": "Author Notification (Round 2) Fri",
+          "date": "2027-04-15",
+          "label": "PLDI Research Papers Final acceptance noti",
           "type": "result",
-          "source": "https://2027.splashcon.org/track/splashoopsla2027"
+          "source": "https://pldi27.sigplan.org/dates"
         }
       ]
     },
@@ -982,26 +1034,221 @@
         }
       ]
     },
-    "PLDI-2027": {
-      "source": "https://pldi27.sigplan.org/dates",
+    "SC-2027": {
+      "source": "https://sc27.supercomputing.org/all-dates-deadlines/",
       "events": [
         {
-          "date": "2027-03-04",
-          "label": "PLDI Research Papers Author response perio",
+          "date": "2027-04-01",
+          "label": "Abstract Submissions Close",
+          "type": "abstract",
+          "source": "https://sc27.supercomputing.org/all-dates-deadlines/"
+        },
+        {
+          "date": "2027-04-28",
+          "label": "(No Extensions ) Paper Submissions Close (",
+          "type": "submission",
+          "source": "https://sc27.supercomputing.org/all-dates-deadlines/"
+        },
+        {
+          "date": "2027-07-01",
+          "label": "Review/Rebuttal Period",
           "type": "rebuttal",
-          "source": "https://pldi27.sigplan.org/dates"
+          "source": "https://sc27.supercomputing.org/all-dates-deadlines/"
         },
         {
-          "date": "2027-03-23",
-          "label": "PLDI Research Papers Author notification T",
+          "date": "2027-07-26",
+          "label": "Notifications",
           "type": "result",
-          "source": "https://pldi27.sigplan.org/dates"
+          "source": "https://sc27.supercomputing.org/all-dates-deadlines/"
         },
         {
-          "date": "2027-04-15",
-          "label": "PLDI Research Papers Final acceptance noti",
+          "date": "2027-08-05",
+          "label": "Notifications",
           "type": "result",
-          "source": "https://pldi27.sigplan.org/dates"
+          "source": "https://sc27.supercomputing.org/all-dates-deadlines/"
+        },
+        {
+          "date": "2027-08-09",
+          "label": "Notifications Sent Mentor–Protégé",
+          "type": "result",
+          "source": "https://sc27.supercomputing.org/all-dates-deadlines/"
+        },
+        {
+          "date": "2027-09-03",
+          "label": "Notifications",
+          "type": "result",
+          "source": "https://sc27.supercomputing.org/all-dates-deadlines/"
+        },
+        {
+          "date": "2027-09-20",
+          "label": "Notifications",
+          "type": "result",
+          "source": "https://sc27.supercomputing.org/all-dates-deadlines/"
+        },
+        {
+          "date": "2027-09-24",
+          "label": "Paper Notifications",
+          "type": "result",
+          "source": "https://sc27.supercomputing.org/all-dates-deadlines/"
+        },
+        {
+          "date": "2027-09-25",
+          "label": "Notifications",
+          "type": "result",
+          "source": "https://sc27.supercomputing.org/all-dates-deadlines/"
+        }
+      ]
+    },
+    "POPL-2027": {
+      "source": "https://popl27.sigplan.org/dates",
+      "events": [
+        {
+          "date": "2026-09-07",
+          "label": "POPL Author response period Mon",
+          "type": "rebuttal",
+          "source": "https://popl27.sigplan.org/dates"
+        },
+        {
+          "date": "2026-09-25",
+          "label": "VMCAI Paper Submission Fri",
+          "type": "submission",
+          "source": "https://popl27.sigplan.org/dates"
+        },
+        {
+          "date": "2026-09-30",
+          "label": "POPL Author notification Wed",
+          "type": "result",
+          "source": "https://popl27.sigplan.org/dates"
+        },
+        {
+          "date": "2026-10-07",
+          "label": "VMCAI Artifact Smoke Test Notification Wed",
+          "type": "result",
+          "source": "https://popl27.sigplan.org/dates"
+        },
+        {
+          "date": "2026-10-10",
+          "label": "Artifact Evaluation Artifact Submission De",
+          "type": "submission",
+          "source": "https://popl27.sigplan.org/dates"
+        },
+        {
+          "date": "2026-10-12",
+          "label": "PriSC Submission Deadline Mon",
+          "type": "submission",
+          "source": "https://popl27.sigplan.org/dates"
+        },
+        {
+          "date": "2026-10-15",
+          "label": "PLMW @ POPL Submission Deadline Thu",
+          "type": "submission",
+          "source": "https://popl27.sigplan.org/dates"
+        },
+        {
+          "date": "2026-10-23",
+          "label": "PEPM Submission Deadline Fri",
+          "type": "submission",
+          "source": "https://popl27.sigplan.org/dates"
+        },
+        {
+          "date": "2026-10-27",
+          "label": "WAVE Submission Deadline Tue",
+          "type": "submission",
+          "source": "https://popl27.sigplan.org/dates"
+        },
+        {
+          "date": "2026-10-28",
+          "label": "TPSA Submission Deadline Wed",
+          "type": "submission",
+          "source": "https://popl27.sigplan.org/dates"
+        }
+      ]
+    },
+    "PPoPP-2027": {
+      "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers",
+      "events": [
+        {
+          "date": "2026-08-03",
+          "label": "Location: Salt Lake City, Utah, USA Co-loc",
+          "type": "submission",
+          "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"
+        },
+        {
+          "date": "2026-10-06",
+          "label": "Submission website: https://ppopp27-summer",
+          "type": "rebuttal",
+          "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"
+        },
+        {
+          "date": "2026-10-15",
+          "label": "Author response period Tuesday, October 13",
+          "type": "rebuttal",
+          "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"
+        },
+        {
+          "date": "2026-10-15",
+          "label": "Author notification Tue 13 - Thu",
+          "type": "result",
+          "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"
+        },
+        {
+          "date": "2026-10-26",
+          "label": "Author notification Monday,",
+          "type": "result",
+          "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"
+        },
+        {
+          "date": "2026-12-14",
+          "label": "Artifact notification by AE committee Mond",
+          "type": "result",
+          "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Final paper due Friday,",
+          "type": "camera",
+          "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"
+        }
+      ]
+    },
+    "SIGOPS ATC-2027": {
+      "source": "https://atc.sigops.org/2027/call-for-papers/",
+      "events": [
+        {
+          "date": "2027-01-19",
+          "label": "A TC &#x27;27 IN THIS CALL 01 / 10 01 Impo",
+          "type": "submission",
+          "source": "https://atc.sigops.org/2027/call-for-papers/"
+        },
+        {
+          "date": "2027-04-03",
+          "label": "Submission deadline No extensions · Anywhe",
+          "type": "submission",
+          "source": "https://atc.sigops.org/2027/call-for-papers/"
+        },
+        {
+          "date": "2027-04-05",
+          "label": "Author response period begins 72-hour resp",
+          "type": "rebuttal",
+          "source": "https://atc.sigops.org/2027/call-for-papers/"
+        },
+        {
+          "date": "2027-04-27",
+          "label": "Author response due End of day AOE",
+          "type": "rebuttal",
+          "source": "https://atc.sigops.org/2027/call-for-papers/"
+        },
+        {
+          "date": "2027-05-28",
+          "label": "Author notification",
+          "type": "result",
+          "source": "https://atc.sigops.org/2027/call-for-papers/"
+        },
+        {
+          "date": "2027-07-01",
+          "label": "Camera-ready papers due 28 JUN –",
+          "type": "camera",
+          "source": "https://atc.sigops.org/2027/call-for-papers/"
         }
       ]
     },
@@ -1096,159 +1343,6 @@
           "label": "Camera-ready deadline for accepted papers",
           "type": "camera",
           "source": "https://acm-stoc.org/stoc2027/stoc2027-cfp.html"
-        }
-      ]
-    },
-    "POPL-2027": {
-      "source": "https://popl27.sigplan.org/dates",
-      "events": [
-        {
-          "date": "2026-09-07",
-          "label": "POPL Author response period Mon",
-          "type": "rebuttal",
-          "source": "https://popl27.sigplan.org/dates"
-        },
-        {
-          "date": "2026-09-25",
-          "label": "VMCAI Paper Submission Fri",
-          "type": "submission",
-          "source": "https://popl27.sigplan.org/dates"
-        },
-        {
-          "date": "2026-09-30",
-          "label": "POPL Author notification Wed",
-          "type": "result",
-          "source": "https://popl27.sigplan.org/dates"
-        },
-        {
-          "date": "2026-10-07",
-          "label": "VMCAI Artifact Smoke Test Notification Wed",
-          "type": "result",
-          "source": "https://popl27.sigplan.org/dates"
-        },
-        {
-          "date": "2026-10-10",
-          "label": "Artifact Evaluation Artifact Submission De",
-          "type": "submission",
-          "source": "https://popl27.sigplan.org/dates"
-        },
-        {
-          "date": "2026-10-12",
-          "label": "PriSC Submission Deadline Mon",
-          "type": "submission",
-          "source": "https://popl27.sigplan.org/dates"
-        },
-        {
-          "date": "2026-10-15",
-          "label": "PLMW @ POPL Submission Deadline Thu",
-          "type": "submission",
-          "source": "https://popl27.sigplan.org/dates"
-        },
-        {
-          "date": "2026-10-23",
-          "label": "PEPM Submission Deadline Fri",
-          "type": "submission",
-          "source": "https://popl27.sigplan.org/dates"
-        },
-        {
-          "date": "2026-10-27",
-          "label": "WAVE Submission Deadline Tue",
-          "type": "submission",
-          "source": "https://popl27.sigplan.org/dates"
-        },
-        {
-          "date": "2026-10-28",
-          "label": "TPSA Submission Deadline Wed",
-          "type": "submission",
-          "source": "https://popl27.sigplan.org/dates"
-        }
-      ]
-    },
-    "SIGOPS ATC-2027": {
-      "source": "https://atc.sigops.org/2027/call-for-papers/",
-      "events": [
-        {
-          "date": "2027-01-19",
-          "label": "A TC &#x27;27 IN THIS CALL 01 / 10 01 Impo",
-          "type": "submission",
-          "source": "https://atc.sigops.org/2027/call-for-papers/"
-        },
-        {
-          "date": "2027-04-03",
-          "label": "Submission deadline No extensions · Anywhe",
-          "type": "submission",
-          "source": "https://atc.sigops.org/2027/call-for-papers/"
-        },
-        {
-          "date": "2027-04-05",
-          "label": "Author response period begins 72-hour resp",
-          "type": "rebuttal",
-          "source": "https://atc.sigops.org/2027/call-for-papers/"
-        },
-        {
-          "date": "2027-04-27",
-          "label": "Author response due End of day AOE",
-          "type": "rebuttal",
-          "source": "https://atc.sigops.org/2027/call-for-papers/"
-        },
-        {
-          "date": "2027-05-28",
-          "label": "Author notification",
-          "type": "result",
-          "source": "https://atc.sigops.org/2027/call-for-papers/"
-        },
-        {
-          "date": "2027-07-01",
-          "label": "Camera-ready papers due 28 JUN –",
-          "type": "camera",
-          "source": "https://atc.sigops.org/2027/call-for-papers/"
-        }
-      ]
-    },
-    "PPoPP-2027": {
-      "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers",
-      "events": [
-        {
-          "date": "2026-08-03",
-          "label": "Location: Salt Lake City, Utah, USA Co-loc",
-          "type": "submission",
-          "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"
-        },
-        {
-          "date": "2026-10-06",
-          "label": "Submission website: https://ppopp27-summer",
-          "type": "rebuttal",
-          "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"
-        },
-        {
-          "date": "2026-10-15",
-          "label": "Author response period Tuesday, October 13",
-          "type": "rebuttal",
-          "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"
-        },
-        {
-          "date": "2026-10-15",
-          "label": "Author notification Tue 13 - Thu",
-          "type": "result",
-          "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"
-        },
-        {
-          "date": "2026-10-26",
-          "label": "Author notification Monday,",
-          "type": "result",
-          "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"
-        },
-        {
-          "date": "2026-12-14",
-          "label": "Artifact notification by AE committee Mond",
-          "type": "result",
-          "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"
-        },
-        {
-          "date": "2026-12-18",
-          "label": "Final paper due Friday,",
-          "type": "camera",
-          "source": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers"
         }
       ]
     },

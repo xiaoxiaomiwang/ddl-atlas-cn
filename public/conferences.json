@@ -17058,7 +17058,7 @@
     "place": "Tokyo, Japan",
     "timeline": [
       {
-        "date": "2026-12-05",
+        "date": "2026-12-12",
         "abstractDate": "",
         "comment": ""
       }
@@ -25682,24 +25682,18 @@
     ]
   },
   {
-    "id": "pg26-2027p",
+    "id": "pg27",
     "title": "PG",
     "description": "Pacific Graphics, The Pacific Conference on Computer Graphics and Applications",
     "category": "CG",
     "rank": "B",
     "year": 2027,
-    "link": "https://pacificgraphics2026.github.io/",
+    "link": "https://pacificgraphics2027.github.io/",
     "timezone": "AoE",
-    "conferenceDate": "October 6-9, 2027",
-    "conferenceStart": "2027-10-06",
-    "place": "Singapore Management University, Singapore",
-    "timeline": [
-      {
-        "date": "2027-06-08",
-        "abstractDate": "2027-06-01",
-        "comment": ""
-      }
-    ],
+    "conferenceDate": "October 10-13, 2027",
+    "conferenceStart": "2027-10-10",
+    "place": "Hong Kong, China",
+    "timeline": [],
     "acceptRates": [
       {
         "year": 2025,
@@ -25725,9 +25719,7 @@
         "submitted": 145,
         "accepted": 56
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "pkc27",
@@ -27068,21 +27060,21 @@
     ]
   },
   {
-    "id": "sc26-2027p",
+    "id": "sc27",
     "title": "SC",
     "description": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
     "category": "DS",
     "rank": "A",
     "year": 2027,
-    "link": "https://sc26.supercomputing.org/",
+    "link": "https://sc27.supercomputing.org/",
     "timezone": "AoE",
-    "conferenceDate": "November 16-20, 2027",
-    "conferenceStart": "2027-11-16",
-    "place": "McCormick Place, Chicago, Illinois, USA",
+    "conferenceDate": "November 14-19, 2027",
+    "conferenceStart": "2027-11-14",
+    "place": "Denver, Colorado, USA",
     "timeline": [
       {
-        "date": "2027-04-08",
-        "abstractDate": "2027-04-01",
+        "date": "2027-04-01",
+        "abstractDate": "2027-03-25",
         "comment": ""
       }
     ],
@@ -27093,9 +27085,7 @@
         "submitted": 623,
         "accepted": 137
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "sca26-2027p",
@@ -31897,7 +31887,7 @@
     "place": "Tokyo, Japan",
     "timeline": [
       {
-        "date": "2027-12-05",
+        "date": "2027-12-12",
         "abstractDate": "",
         "comment": ""
       }
@@ -42191,21 +42181,21 @@
     "projectedFrom": 2027
   },
   {
-    "id": "sc26-2028p",
+    "id": "sc27-2028p",
     "title": "SC",
     "description": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
     "category": "DS",
     "rank": "A",
     "year": 2028,
-    "link": "https://sc26.supercomputing.org/",
+    "link": "https://sc27.supercomputing.org/",
     "timezone": "AoE",
-    "conferenceDate": "November 16-20, 2028",
-    "conferenceStart": "2028-11-16",
-    "place": "McCormick Place, Chicago, Illinois, USA",
+    "conferenceDate": "November 14-19, 2028",
+    "conferenceStart": "2028-11-14",
+    "place": "Denver, Colorado, USA",
     "timeline": [
       {
-        "date": "2028-04-08",
-        "abstractDate": "2028-04-01",
+        "date": "2028-04-01",
+        "abstractDate": "2028-03-25",
         "comment": ""
       }
     ],
@@ -42218,7 +42208,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "sca26-2028p",
@@ -45744,7 +45734,7 @@
     "place": "Tokyo, Japan",
     "timeline": [
       {
-        "date": "2028-12-05",
+        "date": "2028-12-12",
         "abstractDate": "",
         "comment": ""
       }
@@ -51944,6 +51934,36 @@
         "rate": 26.3,
         "submitted": 152,
         "accepted": 40
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "sc27-2029p",
+    "title": "SC",
+    "description": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+    "category": "DS",
+    "rank": "A",
+    "year": 2029,
+    "link": "https://sc27.supercomputing.org/",
+    "timezone": "AoE",
+    "conferenceDate": "November 14-19, 2029",
+    "conferenceStart": "2029-11-14",
+    "place": "Denver, Colorado, USA",
+    "timeline": [
+      {
+        "date": "2029-04-01",
+        "abstractDate": "2029-03-25",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2025,
+        "rate": 22.0,
+        "submitted": 623,
+        "accepted": 137
       }
     ],
     "projected": true,
