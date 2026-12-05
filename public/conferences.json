@@ -1919,6 +1919,27 @@
     ]
   },
   {
+    "id": "chase26",
+    "title": "CHASE",
+    "description": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+    "category": "MX",
+    "rank": "N",
+    "year": 2026,
+    "link": "https://conferences.computer.org/chase2026/",
+    "timezone": "AoE",
+    "conferenceDate": "August 4-6, 2026",
+    "conferenceStart": "2026-08-04",
+    "place": "Pittsburgh, PA, USA",
+    "timeline": [
+      {
+        "date": "2026-02-16",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": []
+  },
+  {
     "id": "ches26",
     "title": "CHES",
     "description": "International Conference on Cryptographic Hardware and Embedded Systems",
@@ -3442,6 +3463,27 @@
         "accepted": 101
       }
     ]
+  },
+  {
+    "id": "dsc26",
+    "title": "DSC",
+    "description": "International Conference on Data Science in Cyberspace",
+    "category": "DB",
+    "rank": "N",
+    "year": 2026,
+    "link": "https://dsc.pcl.ac.cn/2026/",
+    "timezone": "AoE",
+    "conferenceDate": "November 6-8, 2026",
+    "conferenceStart": "2026-11-06",
+    "place": "Qingdao, China",
+    "timeline": [
+      {
+        "date": "2026-09-05",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": []
   },
   {
     "id": "dsn26",
@@ -16416,6 +16458,27 @@
     ]
   },
   {
+    "id": "chase27",
+    "title": "CHASE",
+    "description": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+    "category": "MX",
+    "rank": "N",
+    "year": 2027,
+    "link": "https://conferences.computer.org/chase2027/",
+    "timezone": "AoE",
+    "conferenceDate": "Early August, 2027",
+    "conferenceStart": "",
+    "place": "Chapel Hill, NC, USA",
+    "timeline": [
+      {
+        "date": "2027-01-31",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": []
+  },
+  {
     "id": "ches27",
     "title": "CHES",
     "description": "International Conference on Cryptographic Hardware and Embedded Systems",
@@ -17991,6 +18054,29 @@
         "accepted": 101
       }
     ]
+  },
+  {
+    "id": "dsc26-2027p",
+    "title": "DSC",
+    "description": "International Conference on Data Science in Cyberspace",
+    "category": "DB",
+    "rank": "N",
+    "year": 2027,
+    "link": "https://dsc.pcl.ac.cn/2026/",
+    "timezone": "AoE",
+    "conferenceDate": "November 6-8, 2027",
+    "conferenceStart": "2027-11-06",
+    "place": "Qingdao, China",
+    "timeline": [
+      {
+        "date": "2027-09-05",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [],
+    "projected": true,
+    "projectedFrom": 2026
   },
   {
     "id": "dsn27",
@@ -31260,6 +31346,29 @@
     "projectedFrom": 2027
   },
   {
+    "id": "chase27-2028p",
+    "title": "CHASE",
+    "description": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+    "category": "MX",
+    "rank": "N",
+    "year": 2028,
+    "link": "https://conferences.computer.org/chase2027/",
+    "timezone": "AoE",
+    "conferenceDate": "Early August, 2028",
+    "conferenceStart": "",
+    "place": "Chapel Hill, NC, USA",
+    "timeline": [
+      {
+        "date": "2028-01-31",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
     "id": "ches27-2028p",
     "title": "CHES",
     "description": "International Conference on Cryptographic Hardware and Embedded Systems",
@@ -32864,6 +32973,29 @@
     ],
     "projected": true,
     "projectedFrom": 2027
+  },
+  {
+    "id": "dsc26-2028p",
+    "title": "DSC",
+    "description": "International Conference on Data Science in Cyberspace",
+    "category": "DB",
+    "rank": "N",
+    "year": 2028,
+    "link": "https://dsc.pcl.ac.cn/2026/",
+    "timezone": "AoE",
+    "conferenceDate": "November 6-8, 2028",
+    "conferenceStart": "2028-11-06",
+    "place": "Qingdao, China",
+    "timeline": [
+      {
+        "date": "2028-09-05",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [],
+    "projected": true,
+    "projectedFrom": 2026
   },
   {
     "id": "dsn27-2028p",
@@ -45406,6 +45538,29 @@
         "accepted": 35
       }
     ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "chase27-2029p",
+    "title": "CHASE",
+    "description": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+    "category": "MX",
+    "rank": "N",
+    "year": 2029,
+    "link": "https://conferences.computer.org/chase2027/",
+    "timezone": "AoE",
+    "conferenceDate": "Early August, 2029",
+    "conferenceStart": "",
+    "place": "Chapel Hill, NC, USA",
+    "timeline": [
+      {
+        "date": "2029-01-31",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [],
     "projected": true,
     "projectedFrom": 2027
   },
