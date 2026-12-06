@@ -16477,8 +16477,8 @@
     "year": 2027,
     "link": "https://conferences.computer.org/chase2027/",
     "timezone": "AoE",
-    "conferenceDate": "Early August, 2027",
-    "conferenceStart": "",
+    "conferenceDate": "August 2-5, 2027",
+    "conferenceStart": "2027-08-02",
     "place": "Chapel Hill, NC, USA",
     "timeline": [
       {
@@ -18144,8 +18144,8 @@
     "year": 2027,
     "link": "https://2027.eacl.org/",
     "timezone": "UTC-12",
-    "conferenceDate": "March 9-14, 2027",
-    "conferenceStart": "2027-03-09",
+    "conferenceDate": "March 10-12, 2027",
+    "conferenceStart": "2027-03-10",
     "place": "Athens, Greece",
     "timeline": [
       {
@@ -18249,9 +18249,9 @@
     "place": "Athens, Greece",
     "timeline": [
       {
-        "date": "2027-04-14",
-        "abstractDate": "",
-        "comment": ""
+        "date": "2027-04-30",
+        "abstractDate": "2027-04-26",
+        "comment": "Main track; phase 1 notification June 11; author response June 26-30."
       }
     ],
     "acceptRates": [
@@ -31365,8 +31365,8 @@
     "year": 2028,
     "link": "https://conferences.computer.org/chase2027/",
     "timezone": "AoE",
-    "conferenceDate": "Early August, 2028",
-    "conferenceStart": "",
+    "conferenceDate": "August 2-5, 2028",
+    "conferenceStart": "2028-08-02",
     "place": "Chapel Hill, NC, USA",
     "timeline": [
       {
@@ -33065,8 +33065,8 @@
     "year": 2028,
     "link": "https://2027.eacl.org/",
     "timezone": "UTC-12",
-    "conferenceDate": "March 9-14, 2028",
-    "conferenceStart": "2028-03-09",
+    "conferenceDate": "March 10-12, 2028",
+    "conferenceStart": "2028-03-10",
     "place": "Athens, Greece",
     "timeline": [
       {
@@ -33176,9 +33176,9 @@
     "place": "Athens, Greece",
     "timeline": [
       {
-        "date": "2028-04-14",
-        "abstractDate": "",
-        "comment": ""
+        "date": "2028-04-30",
+        "abstractDate": "2028-04-26",
+        "comment": "Main track; phase 1 notification June 11; author response June 26-30."
       }
     ],
     "acceptRates": [
@@ -34451,7 +34451,18 @@
     "conferenceDate": "February 28-March 1, 2028",
     "conferenceStart": "2028-02-28",
     "place": "Seattle, WA, USA",
-    "timeline": [],
+    "timeline": [
+      {
+        "date": "2027-03-16",
+        "abstractDate": "",
+        "comment": "Spring deadline; USENIX preliminary CFP"
+      },
+      {
+        "date": "2027-09-07",
+        "abstractDate": "",
+        "comment": "Fall deadline; USENIX preliminary CFP"
+      }
+    ],
     "acceptRates": [
       {
         "year": 2026,
@@ -45602,8 +45613,8 @@
     "year": 2029,
     "link": "https://conferences.computer.org/chase2027/",
     "timezone": "AoE",
-    "conferenceDate": "Early August, 2029",
-    "conferenceStart": "",
+    "conferenceDate": "August 2-5, 2029",
+    "conferenceStart": "2029-08-02",
     "place": "Chapel Hill, NC, USA",
     "timeline": [
       {
@@ -46516,8 +46527,8 @@
     "year": 2029,
     "link": "https://2027.eacl.org/",
     "timezone": "UTC-12",
-    "conferenceDate": "March 9-14, 2029",
-    "conferenceStart": "2029-03-09",
+    "conferenceDate": "March 10-12, 2029",
+    "conferenceStart": "2029-03-10",
     "place": "Athens, Greece",
     "timeline": [
       {
@@ -46627,9 +46638,9 @@
     "place": "Athens, Greece",
     "timeline": [
       {
-        "date": "2029-04-14",
-        "abstractDate": "",
-        "comment": ""
+        "date": "2029-04-30",
+        "abstractDate": "2029-04-26",
+        "comment": "Main track; phase 1 notification June 11; author response June 26-30."
       }
     ],
     "acceptRates": [
@@ -47386,27 +47397,27 @@
     "projectedFrom": 2027
   },
   {
-    "id": "fast27-2029p",
+    "id": "fast28-2029p",
     "title": "FAST",
     "description": "USENIX Conference on File and Storage Technologies",
     "category": "DS",
     "rank": "A",
     "year": 2029,
-    "link": "https://www.usenix.org/conference/fast27",
+    "link": "https://www.usenix.org/conference/fast28",
     "timezone": "AoE",
-    "conferenceDate": "FEBRUARY 23-25, 2029",
-    "conferenceStart": "2029-02-23",
-    "place": "Renton, WA, USA",
+    "conferenceDate": "February 28-March 1, 2029",
+    "conferenceStart": "2029-02-28",
+    "place": "Seattle, WA, USA",
     "timeline": [
       {
-        "date": "2028-03-17",
+        "date": "2028-03-16",
         "abstractDate": "",
-        "comment": "Spring deadline"
+        "comment": "Spring deadline; USENIX preliminary CFP"
       },
       {
-        "date": "2028-09-15",
+        "date": "2028-09-07",
         "abstractDate": "",
-        "comment": "Fall deadline"
+        "comment": "Fall deadline; USENIX preliminary CFP"
       }
     ],
     "acceptRates": [
@@ -47436,7 +47447,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2027
+    "projectedFrom": 2028
   },
   {
     "id": "fc27-2029p",
