@@ -92,5 +92,52 @@
         "source": "https://aclrollingreview.org/dates"
       }
     ]
+  },
+  {
+    "id": "arr-jan-2027",
+    "title": "ARR JAN",
+    "description": "ACL Rolling Review · January 2027 cycle",
+    "category": "ARR",
+    "rank": "N",
+    "year": 2027,
+    "link": "https://aclrollingreview.org/dates",
+    "timezone": "AoE",
+    "conferenceDate": "Cycle ends March 12, 2027",
+    "conferenceStart": "",
+    "place": "OpenReview · Online",
+    "timeline": [],
+    "isARR": true,
+    "supplementalEvents": [
+      {
+        "date": "2027-01-04",
+        "label": "ARR 投稿",
+        "type": "submission",
+        "source": "https://aclrollingreview.org/dates"
+      },
+      {
+        "date": "2027-02-06",
+        "label": "Reviews 截止",
+        "type": "result",
+        "source": "https://aclrollingreview.org/dates"
+      },
+      {
+        "date": "2027-02-14",
+        "label": "Author Response 开始",
+        "type": "rebuttal",
+        "source": "https://aclrollingreview.org/dates"
+      },
+      {
+        "date": "2027-02-20",
+        "label": "Author Response 截止",
+        "type": "rebuttal",
+        "source": "https://aclrollingreview.org/dates"
+      },
+      {
+        "date": "2027-03-09",
+        "label": "Meta-review 发布",
+        "type": "result",
+        "source": "https://aclrollingreview.org/dates"
+      }
+    ]
   }
 ]
