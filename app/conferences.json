@@ -23995,21 +23995,21 @@
     ]
   },
   {
-    "id": "iwqos26-2027p",
+    "id": "iwqos27",
     "title": "IWQoS",
     "description": "IEEE/ACM International Symposium on Quality of Service",
     "category": "NW",
     "rank": "B",
     "year": 2027,
-    "link": "https://iwqos2026.ieee-iwqos.org/",
-    "timezone": "AoE",
-    "conferenceDate": "June 30 - July 2, 2027",
-    "conferenceStart": "2027-06-30",
-    "place": "Istanbul, Türkiye",
+    "link": "https://iwqos2027.ieee-iwqos.org/",
+    "timezone": "UTC-5",
+    "conferenceDate": "June 7-9, 2027",
+    "conferenceStart": "2027-06-07",
+    "place": "Atlanta, Georgia, United States",
     "timeline": [
       {
-        "date": "2027-02-23",
-        "abstractDate": "2027-02-16",
+        "date": "2027-02-01",
+        "abstractDate": "2027-01-25",
         "comment": ""
       }
     ],
@@ -24020,9 +24020,7 @@
         "submitted": 428,
         "accepted": 124
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "intellisys27",
@@ -25262,10 +25260,10 @@
     "category": "NW",
     "rank": "B",
     "year": 2027,
-    "link": "https://nossdav.org/",
+    "link": "https://nossdav.org/2027/",
     "timezone": "AoE",
-    "conferenceDate": "TBD",
-    "conferenceStart": "",
+    "conferenceDate": "April 2, 2027",
+    "conferenceStart": "2027-04-02",
     "place": "Ghent, Belgium",
     "timeline": [
       {
@@ -28189,6 +28187,32 @@
     ],
     "projected": true,
     "projectedFrom": 2026
+  },
+  {
+    "id": "sstd27",
+    "title": "SSTD",
+    "description": "International Symposium on Spatial and Temporal Data",
+    "category": "DB",
+    "rank": "C",
+    "year": 2027,
+    "link": "https://sstdconf27.github.io/",
+    "timezone": "AoE",
+    "conferenceDate": "TBD",
+    "conferenceStart": "",
+    "place": "Raleigh, North Carolina, USA",
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "abstractDate": "2026-12-13",
+        "comment": "Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification January 2027 (TBD)"
+      },
+      {
+        "date": "2027-04-11",
+        "abstractDate": "2027-04-04",
+        "comment": "Round 2; Regular research papers; notification June 2027 (TBD)"
+      }
+    ],
+    "acceptRates": []
   },
   {
     "id": "stoc27",
@@ -39038,21 +39062,21 @@
     "projectedFrom": 2027
   },
   {
-    "id": "iwqos26-2028p",
+    "id": "iwqos27-2028p",
     "title": "IWQoS",
     "description": "IEEE/ACM International Symposium on Quality of Service",
     "category": "NW",
     "rank": "B",
     "year": 2028,
-    "link": "https://iwqos2026.ieee-iwqos.org/",
-    "timezone": "AoE",
-    "conferenceDate": "June 30 - July 2, 2028",
-    "conferenceStart": "2028-06-30",
-    "place": "Istanbul, Türkiye",
+    "link": "https://iwqos2027.ieee-iwqos.org/",
+    "timezone": "UTC-5",
+    "conferenceDate": "June 7-9, 2028",
+    "conferenceStart": "2028-06-07",
+    "place": "Atlanta, Georgia, United States",
     "timeline": [
       {
-        "date": "2028-02-23",
-        "abstractDate": "2028-02-16",
+        "date": "2028-02-01",
+        "abstractDate": "2028-01-25",
         "comment": ""
       }
     ],
@@ -39065,7 +39089,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "intellisys27-2028p",
@@ -40293,10 +40317,10 @@
     "category": "NW",
     "rank": "B",
     "year": 2028,
-    "link": "https://nossdav.org/",
+    "link": "https://nossdav.org/2027/",
     "timezone": "AoE",
-    "conferenceDate": "TBD",
-    "conferenceStart": "",
+    "conferenceDate": "April 2, 2028",
+    "conferenceStart": "2028-04-02",
     "place": "Ghent, Belgium",
     "timeline": [
       {
@@ -50209,6 +50233,36 @@
     "projectedFrom": 2027
   },
   {
+    "id": "iwqos27-2029p",
+    "title": "IWQoS",
+    "description": "IEEE/ACM International Symposium on Quality of Service",
+    "category": "NW",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://iwqos2027.ieee-iwqos.org/",
+    "timezone": "UTC-5",
+    "conferenceDate": "June 7-9, 2029",
+    "conferenceStart": "2029-06-07",
+    "place": "Atlanta, Georgia, United States",
+    "timeline": [
+      {
+        "date": "2029-02-01",
+        "abstractDate": "2029-01-25",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2025,
+        "rate": 29.0,
+        "submitted": 428,
+        "accepted": 124
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
     "id": "intellisys27-2029p",
     "title": "IntelliSys",
     "description": "Intelligent Systems Conference",
@@ -50963,10 +51017,10 @@
     "category": "NW",
     "rank": "B",
     "year": 2029,
-    "link": "https://nossdav.org/",
+    "link": "https://nossdav.org/2027/",
     "timezone": "AoE",
-    "conferenceDate": "TBD",
-    "conferenceStart": "",
+    "conferenceDate": "April 2, 2029",
+    "conferenceStart": "2029-04-02",
     "place": "Ghent, Belgium",
     "timeline": [
       {
@@ -52752,6 +52806,34 @@
         "accepted": 16
       }
     ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "sstd27-2029p",
+    "title": "SSTD",
+    "description": "International Symposium on Spatial and Temporal Data",
+    "category": "DB",
+    "rank": "C",
+    "year": 2029,
+    "link": "https://sstdconf27.github.io/",
+    "timezone": "AoE",
+    "conferenceDate": "TBD",
+    "conferenceStart": "",
+    "place": "Raleigh, North Carolina, USA",
+    "timeline": [
+      {
+        "date": "2028-12-19",
+        "abstractDate": "2028-12-13",
+        "comment": "Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification January 2027 (TBD)"
+      },
+      {
+        "date": "2029-04-11",
+        "abstractDate": "2029-04-04",
+        "comment": "Round 2; Regular research papers; notification June 2027 (TBD)"
+      }
+    ],
+    "acceptRates": [],
     "projected": true,
     "projectedFrom": 2027
   },
