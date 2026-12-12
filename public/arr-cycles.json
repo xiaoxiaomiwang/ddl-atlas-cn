@@ -1,52 +1,5 @@
 [
   {
-    "id": "arr-aug-2026",
-    "title": "ARR AUG",
-    "description": "ACL Rolling Review · August 2026 cycle",
-    "category": "ARR",
-    "rank": "N",
-    "year": 2026,
-    "link": "https://aclrollingreview.org/dates",
-    "timezone": "AoE",
-    "conferenceDate": "Cycle ends October 11, 2026",
-    "conferenceStart": "",
-    "place": "OpenReview · Online",
-    "timeline": [],
-    "isARR": true,
-    "supplementalEvents": [
-      {
-        "date": "2026-08-03",
-        "label": "ARR 投稿",
-        "type": "submission",
-        "source": "https://aclrollingreview.org/dates"
-      },
-      {
-        "date": "2026-09-07",
-        "label": "Reviews 截止",
-        "type": "result",
-        "source": "https://aclrollingreview.org/dates"
-      },
-      {
-        "date": "2026-09-14",
-        "label": "Author Response 开始",
-        "type": "rebuttal",
-        "source": "https://aclrollingreview.org/dates"
-      },
-      {
-        "date": "2026-09-24",
-        "label": "Author Response 截止",
-        "type": "rebuttal",
-        "source": "https://aclrollingreview.org/dates"
-      },
-      {
-        "date": "2026-10-08",
-        "label": "Meta-review 发布",
-        "type": "result",
-        "source": "https://aclrollingreview.org/dates"
-      }
-    ]
-  },
-  {
     "id": "arr-oct-2026",
     "title": "ARR OCT",
     "description": "ACL Rolling Review · October 2026 cycle",
