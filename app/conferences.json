@@ -2217,7 +2217,14 @@
         "comment": ""
       }
     ],
-    "acceptRates": []
+    "acceptRates": [
+      {
+        "year": 2024,
+        "rate": 29.4,
+        "submitted": 119,
+        "accepted": 35
+      }
+    ]
   },
   {
     "id": "cocoon26",
@@ -16767,7 +16774,14 @@
         "comment": ""
       }
     ],
-    "acceptRates": [],
+    "acceptRates": [
+      {
+        "year": 2024,
+        "rate": 29.4,
+        "submitted": 119,
+        "accepted": 35
+      }
+    ],
     "projected": true,
     "projectedFrom": 2026
   },
@@ -22514,17 +22528,17 @@
     "acceptRates": []
   },
   {
-    "id": "vis26-2027p",
+    "id": "vis27",
     "title": "IEEE VIS",
     "description": "IEEE Visualization Conference",
     "category": "CG",
     "rank": "A",
     "year": 2027,
-    "link": "https://ieeevis.org/year/2026/welcome",
+    "link": "https://ieeevis.org/year/2027/welcome/",
     "timezone": "AoE",
-    "conferenceDate": "November 10-13, 2027",
-    "conferenceStart": "2027-11-10",
-    "place": "Boston, Massachusetts, USA",
+    "conferenceDate": "November 7-12, 2027",
+    "conferenceStart": "2027-11-07",
+    "place": "Chicago, Illinois, USA",
     "timeline": [
       {
         "date": "2027-03-31",
@@ -22557,9 +22571,7 @@
         "submitted": 460,
         "accepted": 119
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "vr27",
@@ -26046,20 +26058,20 @@
     ]
   },
   {
-    "id": "prcv26-2027p",
+    "id": "prcv27",
     "title": "PRCV",
     "description": "Chinese Conference on Pattern Recognition and Computer Vision",
     "category": "CG",
     "rank": "C",
     "year": 2027,
-    "link": "https://www.prcv.cn/web/#/home",
-    "timezone": "AoE",
-    "conferenceDate": "August 23-24, 2027",
-    "conferenceStart": "2027-08-23",
-    "place": "Harbin, China",
+    "link": "https://www.prcv.cn/",
+    "timezone": "UTC+8",
+    "conferenceDate": "October 15-17, 2027",
+    "conferenceStart": "2027-10-15",
+    "place": "Dunhuang, China",
     "timeline": [
       {
-        "date": "2027-05-30",
+        "date": "2027-06-10",
         "abstractDate": "",
         "comment": ""
       }
@@ -26089,9 +26101,7 @@
         "submitted": 564,
         "accepted": 233
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "pricai2026-2027p",
@@ -28535,7 +28545,14 @@
         "comment": "Firm submission deadline"
       }
     ],
-    "acceptRates": [],
+    "acceptRates": [
+      {
+        "year": 2024,
+        "rate": 19.6,
+        "submitted": 555,
+        "accepted": 109
+      }
+    ],
     "projected": true,
     "projectedFrom": 2025
   },
@@ -31697,7 +31714,14 @@
         "comment": ""
       }
     ],
-    "acceptRates": [],
+    "acceptRates": [
+      {
+        "year": 2024,
+        "rate": 29.4,
+        "submitted": 119,
+        "accepted": 35
+      }
+    ],
     "projected": true,
     "projectedFrom": 2026
   },
@@ -37507,17 +37531,17 @@
     "projectedFrom": 2027
   },
   {
-    "id": "vis26-2028p",
+    "id": "vis27-2028p",
     "title": "IEEE VIS",
     "description": "IEEE Visualization Conference",
     "category": "CG",
     "rank": "A",
     "year": 2028,
-    "link": "https://ieeevis.org/year/2026/welcome",
+    "link": "https://ieeevis.org/year/2027/welcome/",
     "timezone": "AoE",
-    "conferenceDate": "November 10-13, 2028",
-    "conferenceStart": "2028-11-10",
-    "place": "Boston, Massachusetts, USA",
+    "conferenceDate": "November 7-12, 2028",
+    "conferenceStart": "2028-11-07",
+    "place": "Chicago, Illinois, USA",
     "timeline": [
       {
         "date": "2028-03-31",
@@ -37552,7 +37576,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "vr27-2028p",
@@ -41214,20 +41238,20 @@
     "projectedFrom": 2027
   },
   {
-    "id": "prcv26-2028p",
+    "id": "prcv27-2028p",
     "title": "PRCV",
     "description": "Chinese Conference on Pattern Recognition and Computer Vision",
     "category": "CG",
     "rank": "C",
     "year": 2028,
-    "link": "https://www.prcv.cn/web/#/home",
-    "timezone": "AoE",
-    "conferenceDate": "August 23-24, 2028",
-    "conferenceStart": "2028-08-23",
-    "place": "Harbin, China",
+    "link": "https://www.prcv.cn/",
+    "timezone": "UTC+8",
+    "conferenceDate": "October 15-17, 2028",
+    "conferenceStart": "2028-10-15",
+    "place": "Dunhuang, China",
     "timeline": [
       {
-        "date": "2028-05-30",
+        "date": "2028-06-10",
         "abstractDate": "",
         "comment": ""
       }
@@ -41259,7 +41283,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "pricai2026-2028p",
@@ -49421,6 +49445,54 @@
     "projectedFrom": 2027
   },
   {
+    "id": "vis27-2029p",
+    "title": "IEEE VIS",
+    "description": "IEEE Visualization Conference",
+    "category": "CG",
+    "rank": "A",
+    "year": 2029,
+    "link": "https://ieeevis.org/year/2027/welcome/",
+    "timezone": "AoE",
+    "conferenceDate": "November 7-12, 2029",
+    "conferenceStart": "2029-11-07",
+    "place": "Chicago, Illinois, USA",
+    "timeline": [
+      {
+        "date": "2029-03-31",
+        "abstractDate": "2029-03-21",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2025,
+        "rate": 24.4,
+        "submitted": 537,
+        "accepted": 131
+      },
+      {
+        "year": 2024,
+        "rate": 22.3,
+        "submitted": 557,
+        "accepted": 124
+      },
+      {
+        "year": 2023,
+        "rate": 24.7,
+        "submitted": 539,
+        "accepted": 133
+      },
+      {
+        "year": 2022,
+        "rate": 25.9,
+        "submitted": 460,
+        "accepted": 119
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
     "id": "vr27-2029p",
     "title": "IEEE VR",
     "description": "IEEE Virtual Reality",
@@ -51593,6 +51665,54 @@
         "rate": 23.7,
         "submitted": 131,
         "accepted": 31
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "prcv27-2029p",
+    "title": "PRCV",
+    "description": "Chinese Conference on Pattern Recognition and Computer Vision",
+    "category": "CG",
+    "rank": "C",
+    "year": 2029,
+    "link": "https://www.prcv.cn/",
+    "timezone": "UTC+8",
+    "conferenceDate": "October 15-17, 2029",
+    "conferenceStart": "2029-10-15",
+    "place": "Dunhuang, China",
+    "timeline": [
+      {
+        "date": "2029-06-10",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2026,
+        "rate": 27.5,
+        "submitted": 2809,
+        "accepted": 772
+      },
+      {
+        "year": 2025,
+        "rate": 29.2,
+        "submitted": 2370,
+        "accepted": 692
+      },
+      {
+        "year": 2024,
+        "rate": 37.9,
+        "submitted": 1526,
+        "accepted": 579
+      },
+      {
+        "year": 2022,
+        "rate": 41.3,
+        "submitted": 564,
+        "accepted": 233
       }
     ],
     "projected": true,
