@@ -18341,7 +18341,13 @@
     "conferenceDate": "August 30 - September 3, 2027",
     "conferenceStart": "2027-08-30",
     "place": "Eindhoven, The Netherlands",
-    "timeline": [],
+    "timeline": [
+      {
+        "date": "2027-03-12",
+        "abstractDate": "2027-03-05",
+        "comment": "Research track"
+      }
+    ],
     "acceptRates": [
       {
         "year": 2026,
@@ -20641,7 +20647,13 @@
     "conferenceDate": "August 24-27, 2027",
     "conferenceStart": "2027-08-24",
     "place": "Linköping, Sweden",
-    "timeline": [],
+    "timeline": [
+      {
+        "date": "2027-03-16",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
     "acceptRates": [
       {
         "year": 2025,
@@ -26705,7 +26717,13 @@
     "conferenceDate": "August 23-27, 2027",
     "conferenceStart": "2027-08-23",
     "place": "Honolulu, O‘ahu, Hawaii, USA",
-    "timeline": [],
+    "timeline": [
+      {
+        "date": "2027-04-08",
+        "abstractDate": "2027-04-01",
+        "comment": ""
+      }
+    ],
     "acceptRates": [
       {
         "year": 2025,
@@ -33329,28 +33347,18 @@
     "projectedFrom": 2027
   },
   {
-    "id": "ecmlpkdd2026-2028p",
+    "id": "ecmlpkdd2027-2028p",
     "title": "ECML-PKDD",
     "description": "European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases",
     "category": "DB",
     "rank": "B",
     "year": 2028,
-    "link": "https://ecmlpkdd.org/2026/",
+    "link": "https://ecmlpkdd.org/2027/",
     "timezone": "AoE",
-    "conferenceDate": "September 7-11, 2028",
-    "conferenceStart": "2028-09-07",
-    "place": "Naples, Italy",
+    "conferenceDate": "August 30 - September 3, 2028",
+    "conferenceStart": "2028-08-30",
+    "place": "Eindhoven, The Netherlands",
     "timeline": [
-      {
-        "date": "2027-10-30",
-        "abstractDate": "2027-10-30",
-        "comment": "Journal track, cycle 1; CMT abstract and journal manuscript"
-      },
-      {
-        "date": "2028-01-15",
-        "abstractDate": "2028-01-15",
-        "comment": "Journal track, cycle 2; CMT abstract and journal manuscript"
-      },
       {
         "date": "2028-03-12",
         "abstractDate": "2028-03-05",
@@ -33384,7 +33392,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "ecoop27-2028p",
@@ -35635,20 +35643,20 @@
     "projectedFrom": 2027
   },
   {
-    "id": "icann2026-2028p",
+    "id": "icann2027-2028p",
     "title": "ICANN",
     "description": "International Conference on Artificial Neural Networks",
     "category": "AI",
     "rank": "C",
     "year": 2028,
-    "link": "https://e-nns.org/icann2026/",
+    "link": "https://e-nns.org/icann2027/",
     "timezone": "AoE",
-    "conferenceDate": "September 15-17, 2028",
-    "conferenceStart": "2028-09-15",
-    "place": "Conference center of the School of Psychology, University of Padua, Italy",
+    "conferenceDate": "August 24-27, 2028",
+    "conferenceStart": "2028-08-24",
+    "place": "Linköping, Sweden",
     "timeline": [
       {
-        "date": "2028-03-30",
+        "date": "2028-03-16",
         "abstractDate": "",
         "comment": ""
       }
@@ -35680,7 +35688,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "icaps27-2028p",
@@ -41882,21 +41890,21 @@
     "projectedFrom": 2026
   },
   {
-    "id": "recsys26-2028p",
+    "id": "recsys27-2028p",
     "title": "RecSys",
     "description": "ACM Conference on Recommender Systems",
     "category": "DB",
     "rank": "B",
     "year": 2028,
-    "link": "https://recsys.acm.org/recsys26",
+    "link": "https://recsys.acm.org/recsys27/",
     "timezone": "AoE",
-    "conferenceDate": "September 29 - October 1, 2028",
-    "conferenceStart": "2028-09-29",
-    "place": "Minneapolis, Minnesota, USA",
+    "conferenceDate": "August 23-27, 2028",
+    "conferenceStart": "2028-08-23",
+    "place": "Honolulu, O‘ahu, Hawaii, USA",
     "timeline": [
       {
-        "date": "2028-04-21",
-        "abstractDate": "2028-04-14",
+        "date": "2028-04-08",
+        "abstractDate": "2028-04-01",
         "comment": ""
       }
     ],
@@ -41927,7 +41935,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "rulemlrr2026-2028p",
@@ -46749,6 +46757,54 @@
     "projectedFrom": 2027
   },
   {
+    "id": "ecmlpkdd2027-2029p",
+    "title": "ECML-PKDD",
+    "description": "European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases",
+    "category": "DB",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://ecmlpkdd.org/2027/",
+    "timezone": "AoE",
+    "conferenceDate": "August 30 - September 3, 2029",
+    "conferenceStart": "2029-08-30",
+    "place": "Eindhoven, The Netherlands",
+    "timeline": [
+      {
+        "date": "2029-03-12",
+        "abstractDate": "2029-03-05",
+        "comment": "Research track"
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2026,
+        "rate": 24.3,
+        "submitted": 1150,
+        "accepted": 280
+      },
+      {
+        "year": 2024,
+        "rate": 24.5,
+        "submitted": 826,
+        "accepted": 202
+      },
+      {
+        "year": 2023,
+        "rate": 23.6,
+        "submitted": 829,
+        "accepted": 196
+      },
+      {
+        "year": 2021,
+        "rate": 21.3,
+        "submitted": 685,
+        "accepted": 146
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
     "id": "ecoop27-2029p",
     "title": "ECOOP",
     "description": "European Conference on Object-Oriented Programming",
@@ -48153,6 +48209,54 @@
         "rate": 29.8,
         "submitted": 443,
         "accepted": 132
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "icann2027-2029p",
+    "title": "ICANN",
+    "description": "International Conference on Artificial Neural Networks",
+    "category": "AI",
+    "rank": "C",
+    "year": 2029,
+    "link": "https://e-nns.org/icann2027/",
+    "timezone": "AoE",
+    "conferenceDate": "August 24-27, 2029",
+    "conferenceStart": "2029-08-24",
+    "place": "Linköping, Sweden",
+    "timeline": [
+      {
+        "date": "2029-03-16",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2025,
+        "rate": 45.3,
+        "submitted": 375,
+        "accepted": 170
+      },
+      {
+        "year": 2023,
+        "rate": 45.0,
+        "submitted": 947,
+        "accepted": 426
+      },
+      {
+        "year": 2022,
+        "rate": 45.5,
+        "submitted": 561,
+        "accepted": 255
+      },
+      {
+        "year": 2021,
+        "rate": 53.4,
+        "submitted": 496,
+        "accepted": 265
       }
     ],
     "projected": true,
@@ -52022,6 +52126,54 @@
         "rate": 24.2,
         "submitted": 91,
         "accepted": 22
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "recsys27-2029p",
+    "title": "RecSys",
+    "description": "ACM Conference on Recommender Systems",
+    "category": "DB",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://recsys.acm.org/recsys27/",
+    "timezone": "AoE",
+    "conferenceDate": "August 23-27, 2029",
+    "conferenceStart": "2029-08-23",
+    "place": "Honolulu, O‘ahu, Hawaii, USA",
+    "timeline": [
+      {
+        "date": "2029-04-08",
+        "abstractDate": "2029-04-01",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2025,
+        "rate": 18.8,
+        "submitted": 261,
+        "accepted": 49
+      },
+      {
+        "year": 2024,
+        "rate": 21.8,
+        "submitted": 266,
+        "accepted": 58
+      },
+      {
+        "year": 2023,
+        "rate": 17.5,
+        "submitted": 269,
+        "accepted": 47
+      },
+      {
+        "year": 2022,
+        "rate": 16.9,
+        "submitted": 231,
+        "accepted": 39
       }
     ],
     "projected": true,
