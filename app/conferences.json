@@ -18876,8 +18876,8 @@
     "place": "London, UK",
     "timeline": [
       {
-        "date": "2026-12-15",
-        "abstractDate": "2026-12-08",
+        "date": "2026-12-22",
+        "abstractDate": "2026-12-15",
         "comment": "Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision."
       }
     ],
@@ -28557,24 +28557,18 @@
     "projectedFrom": 2025
   },
   {
-    "id": "uai26-2027p",
+    "id": "uai27",
     "title": "UAI",
     "description": "Conference on Uncertainty in Artificial Intelligence",
     "category": "AI",
     "rank": "B",
     "year": 2027,
-    "link": "https://www.auai.org/uai2026/",
+    "link": "https://www.auai.org/uai2027/",
     "timezone": "AoE",
-    "conferenceDate": "August 18-20, 2027",
-    "conferenceStart": "2027-08-18",
-    "place": "Amsterdam, Netherlands (Hybrid)",
-    "timeline": [
-      {
-        "date": "2027-02-25",
-        "abstractDate": "",
-        "comment": ""
-      }
-    ],
+    "conferenceDate": "August 17-19, 2027",
+    "conferenceStart": "2027-08-17",
+    "place": "Toronto, Canada",
+    "timeline": [],
     "acceptRates": [
       {
         "year": 2024,
@@ -28594,9 +28588,7 @@
         "submitted": 777,
         "accepted": 205
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "uic26-2027p",
@@ -33927,8 +33919,8 @@
     "place": "London, UK",
     "timeline": [
       {
-        "date": "2027-12-15",
-        "abstractDate": "2027-12-08",
+        "date": "2027-12-22",
+        "abstractDate": "2027-12-15",
         "comment": "Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision."
       }
     ],
@@ -46962,8 +46954,8 @@
     "place": "London, UK",
     "timeline": [
       {
-        "date": "2028-12-15",
-        "abstractDate": "2028-12-08",
+        "date": "2028-12-22",
+        "abstractDate": "2028-12-15",
         "comment": "Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision."
       }
     ],
