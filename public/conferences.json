@@ -18744,25 +18744,25 @@
     "projectedFrom": 2026
   },
   {
-    "id": "esorics26-2027p",
+    "id": "esorics27",
     "title": "ESORICS",
     "description": "European Symposium on Research in Computer Security",
     "category": "SC",
     "rank": "B",
     "year": 2027,
-    "link": "https://sites.google.com/di.uniroma1.it/esorics2026/home",
+    "link": "https://www.esorics2027.org/",
     "timezone": "AoE",
-    "conferenceDate": "September 14-16, 2027",
-    "conferenceStart": "2027-09-14",
-    "place": "Rome, Italy",
+    "conferenceDate": "September 13-15, 2027",
+    "conferenceStart": "2027-09-13",
+    "place": "Vienna, Austria",
     "timeline": [
       {
-        "date": "2027-01-09",
+        "date": "2027-01-08",
         "abstractDate": "",
         "comment": "Winter"
       },
       {
-        "date": "2027-04-21",
+        "date": "2027-04-20",
         "abstractDate": "",
         "comment": "Spring"
       }
@@ -18792,9 +18792,7 @@
         "submitted": 478,
         "accepted": 93
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "eswc27",
@@ -19917,7 +19915,7 @@
     "place": "Shenzhen, China",
     "timeline": [
       {
-        "date": "2026-10-02",
+        "date": "2026-10-03",
         "abstractDate": "",
         "comment": ""
       }
@@ -28225,8 +28223,8 @@
     "year": 2027,
     "link": "https://sstdconf27.github.io/",
     "timezone": "AoE",
-    "conferenceDate": "September 1-3, 2027",
-    "conferenceStart": "2027-09-01",
+    "conferenceDate": "August 9-11, 2027",
+    "conferenceStart": "2027-08-09",
     "place": "Raleigh, North Carolina, USA",
     "timeline": [
       {
@@ -28586,7 +28584,13 @@
     "conferenceDate": "August 17-19, 2027",
     "conferenceStart": "2027-08-17",
     "place": "Toronto, Canada",
-    "timeline": [],
+    "timeline": [
+      {
+        "date": "2027-02-26",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
     "acceptRates": [
       {
         "year": 2024,
@@ -33785,25 +33789,25 @@
     "projectedFrom": 2026
   },
   {
-    "id": "esorics26-2028p",
+    "id": "esorics27-2028p",
     "title": "ESORICS",
     "description": "European Symposium on Research in Computer Security",
     "category": "SC",
     "rank": "B",
     "year": 2028,
-    "link": "https://sites.google.com/di.uniroma1.it/esorics2026/home",
+    "link": "https://www.esorics2027.org/",
     "timezone": "AoE",
-    "conferenceDate": "September 14-16, 2028",
-    "conferenceStart": "2028-09-14",
-    "place": "Rome, Italy",
+    "conferenceDate": "September 13-15, 2028",
+    "conferenceStart": "2028-09-13",
+    "place": "Vienna, Austria",
     "timeline": [
       {
-        "date": "2028-01-09",
+        "date": "2028-01-08",
         "abstractDate": "",
         "comment": "Winter"
       },
       {
-        "date": "2028-04-21",
+        "date": "2028-04-20",
         "abstractDate": "",
         "comment": "Spring"
       }
@@ -33835,7 +33839,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "eswc27-2028p",
@@ -43770,20 +43774,20 @@
     "projectedFrom": 2026
   },
   {
-    "id": "uai26-2028p",
+    "id": "uai27-2028p",
     "title": "UAI",
     "description": "Conference on Uncertainty in Artificial Intelligence",
     "category": "AI",
     "rank": "B",
     "year": 2028,
-    "link": "https://www.auai.org/uai2026/",
+    "link": "https://www.auai.org/uai2027/",
     "timezone": "AoE",
-    "conferenceDate": "August 18-20, 2028",
-    "conferenceStart": "2028-08-18",
-    "place": "Amsterdam, Netherlands (Hybrid)",
+    "conferenceDate": "August 17-19, 2028",
+    "conferenceStart": "2028-08-17",
+    "place": "Toronto, Canada",
     "timeline": [
       {
-        "date": "2028-02-25",
+        "date": "2028-02-26",
         "abstractDate": "",
         "comment": ""
       }
@@ -43809,7 +43813,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "uic26-2028p",
@@ -46917,6 +46921,59 @@
       }
     ],
     "acceptRates": [],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "esorics27-2029p",
+    "title": "ESORICS",
+    "description": "European Symposium on Research in Computer Security",
+    "category": "SC",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://www.esorics2027.org/",
+    "timezone": "AoE",
+    "conferenceDate": "September 13-15, 2029",
+    "conferenceStart": "2029-09-13",
+    "place": "Vienna, Austria",
+    "timeline": [
+      {
+        "date": "2029-01-08",
+        "abstractDate": "",
+        "comment": "Winter"
+      },
+      {
+        "date": "2029-04-20",
+        "abstractDate": "",
+        "comment": "Spring"
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2026,
+        "rate": 14.7,
+        "submitted": 882,
+        "accepted": 130
+      },
+      {
+        "year": 2025,
+        "rate": 16.7,
+        "submitted": 600,
+        "accepted": 100
+      },
+      {
+        "year": 2024,
+        "rate": 16.1,
+        "submitted": 535,
+        "accepted": 86
+      },
+      {
+        "year": 2023,
+        "rate": 19.5,
+        "submitted": 478,
+        "accepted": 93
+      }
+    ],
     "projected": true,
     "projectedFrom": 2027
   },
@@ -53082,8 +53139,8 @@
     "year": 2029,
     "link": "https://sstdconf27.github.io/",
     "timezone": "AoE",
-    "conferenceDate": "September 1-3, 2029",
-    "conferenceStart": "2029-09-01",
+    "conferenceDate": "August 9-11, 2029",
+    "conferenceStart": "2029-08-09",
     "place": "Raleigh, North Carolina, USA",
     "timeline": [
       {
@@ -53232,6 +53289,48 @@
         "rate": 24.9,
         "submitted": 209,
         "accepted": 52
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "uai27-2029p",
+    "title": "UAI",
+    "description": "Conference on Uncertainty in Artificial Intelligence",
+    "category": "AI",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://www.auai.org/uai2027/",
+    "timezone": "AoE",
+    "conferenceDate": "August 17-19, 2029",
+    "conferenceStart": "2029-08-17",
+    "place": "Toronto, Canada",
+    "timeline": [
+      {
+        "date": "2029-02-26",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2024,
+        "rate": 26.9,
+        "submitted": 744,
+        "accepted": 200
+      },
+      {
+        "year": 2023,
+        "rate": 31.2,
+        "submitted": 778,
+        "accepted": 243
+      },
+      {
+        "year": 2021,
+        "rate": 26.4,
+        "submitted": 777,
+        "accepted": 205
       }
     ],
     "projected": true,
