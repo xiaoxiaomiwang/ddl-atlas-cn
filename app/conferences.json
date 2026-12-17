@@ -1937,7 +1937,14 @@
         "comment": ""
       }
     ],
-    "acceptRates": []
+    "acceptRates": [
+      {
+        "year": 2026,
+        "rate": 20.5,
+        "submitted": 117,
+        "accepted": 24
+      }
+    ]
   },
   {
     "id": "ches26",
@@ -16494,7 +16501,14 @@
         "comment": ""
       }
     ],
-    "acceptRates": []
+    "acceptRates": [
+      {
+        "year": 2026,
+        "rate": 20.5,
+        "submitted": 117,
+        "accepted": 24
+      }
+    ]
   },
   {
     "id": "ches27",
@@ -31435,7 +31449,14 @@
         "comment": ""
       }
     ],
-    "acceptRates": [],
+    "acceptRates": [
+      {
+        "year": 2026,
+        "rate": 20.5,
+        "submitted": 117,
+        "accepted": 24
+      }
+    ],
     "projected": true,
     "projectedFrom": 2027
   },
@@ -45685,7 +45706,14 @@
         "comment": ""
       }
     ],
-    "acceptRates": [],
+    "acceptRates": [
+      {
+        "year": 2026,
+        "rate": 20.5,
+        "submitted": 117,
+        "accepted": 24
+      }
+    ],
     "projected": true,
     "projectedFrom": 2027
   },
