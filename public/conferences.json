@@ -42988,17 +42988,17 @@
     "projectedFrom": 2027
   },
   {
-    "id": "sigmod27-2028p",
+    "id": "sigmod28",
     "title": "SIGMOD",
     "description": "ACM Conference on Management of Data",
     "category": "DB",
     "rank": "A",
     "year": 2028,
-    "link": "https://2027.sigmod.org/",
+    "link": "https://2028.sigmod.org/",
     "timezone": "AoE",
-    "conferenceDate": "June 13-18, 2028",
-    "conferenceStart": "2028-06-13",
-    "place": "Huntington Beach, CA, USA",
+    "conferenceDate": "June 17-23, 2028",
+    "conferenceStart": "2028-06-17",
+    "place": "Seoul, South Korea",
     "timeline": [
       {
         "date": "2027-01-17",
@@ -43040,9 +43040,7 @@
         "submitted": 660,
         "accepted": 186
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2027
+    ]
   },
   {
     "id": "atc2027-2028p",
@@ -52898,17 +52896,17 @@
     "projectedFrom": 2027
   },
   {
-    "id": "sigmod27-2029p",
+    "id": "sigmod28-2029p",
     "title": "SIGMOD",
     "description": "ACM Conference on Management of Data",
     "category": "DB",
     "rank": "A",
     "year": 2029,
-    "link": "https://2027.sigmod.org/",
+    "link": "https://2028.sigmod.org/",
     "timezone": "AoE",
-    "conferenceDate": "June 13-18, 2029",
-    "conferenceStart": "2029-06-13",
-    "place": "Huntington Beach, CA, USA",
+    "conferenceDate": "June 17-23, 2029",
+    "conferenceStart": "2029-06-17",
+    "place": "Seoul, South Korea",
     "timeline": [
       {
         "date": "2028-01-17",
@@ -52952,7 +52950,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2027
+    "projectedFrom": 2028
   },
   {
     "id": "atc2027-2029p",
