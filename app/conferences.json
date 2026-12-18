@@ -41118,26 +41118,26 @@
     "projectedFrom": 2026
   },
   {
-    "id": "pods27-2028p",
+    "id": "pods28",
     "title": "PODS",
     "description": "ACM Symposium on Principles of Database Systems",
     "category": "DB",
     "rank": "B",
     "year": 2028,
-    "link": "https://2027.sigmod.org/",
+    "link": "https://2028.sigmod.org/calls/pods-research/",
     "timezone": "AoE",
-    "conferenceDate": "June 13-18, 2028",
-    "conferenceStart": "2028-06-13",
-    "place": "Huntington Beach, California, USA",
+    "conferenceDate": "June 17-23, 2028",
+    "conferenceStart": "2028-06-17",
+    "place": "Seoul, South Korea",
     "timeline": [
       {
-        "date": "2027-05-30",
-        "abstractDate": "2027-05-23",
+        "date": "2027-06-02",
+        "abstractDate": "2027-05-26",
         "comment": "First Submission Cycle"
       },
       {
-        "date": "2027-12-10",
-        "abstractDate": "2027-12-03",
+        "date": "2027-12-08",
+        "abstractDate": "2027-12-01",
         "comment": "Second Submission Cycle"
       }
     ],
@@ -41148,9 +41148,7 @@
         "submitted": 127,
         "accepted": 45
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2027
+    ]
   },
   {
     "id": "popl27-2028p",
@@ -51752,26 +51750,26 @@
     "projectedFrom": 2027
   },
   {
-    "id": "pods27-2029p",
+    "id": "pods28-2029p",
     "title": "PODS",
     "description": "ACM Symposium on Principles of Database Systems",
     "category": "DB",
     "rank": "B",
     "year": 2029,
-    "link": "https://2027.sigmod.org/",
+    "link": "https://2028.sigmod.org/calls/pods-research/",
     "timezone": "AoE",
-    "conferenceDate": "June 13-18, 2029",
-    "conferenceStart": "2029-06-13",
-    "place": "Huntington Beach, California, USA",
+    "conferenceDate": "June 17-23, 2029",
+    "conferenceStart": "2029-06-17",
+    "place": "Seoul, South Korea",
     "timeline": [
       {
-        "date": "2028-05-30",
-        "abstractDate": "2028-05-23",
+        "date": "2028-06-02",
+        "abstractDate": "2028-05-26",
         "comment": "First Submission Cycle"
       },
       {
-        "date": "2028-12-10",
-        "abstractDate": "2028-12-03",
+        "date": "2028-12-08",
+        "abstractDate": "2028-12-01",
         "comment": "Second Submission Cycle"
       }
     ],
@@ -51784,7 +51782,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2027
+    "projectedFrom": 2028
   },
   {
     "id": "popl27-2029p",
