@@ -15542,22 +15542,22 @@
     "projectedFrom": 2026
   },
   {
-    "id": "ase26-2027p",
+    "id": "ase27",
     "title": "ASE",
     "description": "International Conference on Automated Software Engineering",
     "category": "SE",
     "rank": "A",
     "year": 2027,
-    "link": "https://conf.researchr.org/home/ase-2026",
+    "link": "https://conf.researchr.org/home/ase-2027",
     "timezone": "AoE",
-    "conferenceDate": "October 13-15, 2027",
-    "conferenceStart": "2027-10-13",
-    "place": "Munich, Germany",
+    "conferenceDate": "October 24-28, 2027",
+    "conferenceStart": "2027-10-24",
+    "place": "El Paso, Texas, USA",
     "timeline": [
       {
-        "date": "2027-03-26",
-        "abstractDate": "",
-        "comment": "March 30 updates only"
+        "date": "2027-03-10",
+        "abstractDate": "2027-03-04",
+        "comment": "Early rejection May 19. Initial notification June 10. Major revision due July 8 with final notification July 27."
       }
     ],
     "acceptRates": [
@@ -15585,9 +15585,7 @@
         "submitted": 531,
         "accepted": 116
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "asiacrypt26-2027p",
@@ -30502,22 +30500,22 @@
     "projectedFrom": 2026
   },
   {
-    "id": "ase26-2028p",
+    "id": "ase27-2028p",
     "title": "ASE",
     "description": "International Conference on Automated Software Engineering",
     "category": "SE",
     "rank": "A",
     "year": 2028,
-    "link": "https://conf.researchr.org/home/ase-2026",
+    "link": "https://conf.researchr.org/home/ase-2027",
     "timezone": "AoE",
-    "conferenceDate": "October 13-15, 2028",
-    "conferenceStart": "2028-10-13",
-    "place": "Munich, Germany",
+    "conferenceDate": "October 24-28, 2028",
+    "conferenceStart": "2028-10-24",
+    "place": "El Paso, Texas, USA",
     "timeline": [
       {
-        "date": "2028-03-26",
-        "abstractDate": "",
-        "comment": "March 30 updates only"
+        "date": "2028-03-10",
+        "abstractDate": "2028-03-04",
+        "comment": "Early rejection May 19. Initial notification June 10. Major revision due July 8 with final notification July 27."
       }
     ],
     "acceptRates": [
@@ -30547,7 +30545,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "asiacrypt26-2028p",
@@ -45078,6 +45076,54 @@
         "rate": 28.8,
         "submitted": 472,
         "accepted": 136
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "ase27-2029p",
+    "title": "ASE",
+    "description": "International Conference on Automated Software Engineering",
+    "category": "SE",
+    "rank": "A",
+    "year": 2029,
+    "link": "https://conf.researchr.org/home/ase-2027",
+    "timezone": "AoE",
+    "conferenceDate": "October 24-28, 2029",
+    "conferenceStart": "2029-10-24",
+    "place": "El Paso, Texas, USA",
+    "timeline": [
+      {
+        "date": "2029-03-10",
+        "abstractDate": "2029-03-04",
+        "comment": "Early rejection May 19. Initial notification June 10. Major revision due July 8 with final notification July 27."
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2025,
+        "rate": 20.8,
+        "submitted": 1190,
+        "accepted": 247
+      },
+      {
+        "year": 2024,
+        "rate": 26.4,
+        "submitted": 587,
+        "accepted": 155
+      },
+      {
+        "year": 2023,
+        "rate": 21.2,
+        "submitted": 633,
+        "accepted": 134
+      },
+      {
+        "year": 2022,
+        "rate": 21.8,
+        "submitted": 531,
+        "accepted": 116
       }
     ],
     "projected": true,
