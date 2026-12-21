@@ -28047,7 +28047,13 @@
     "conferenceDate": "August 8-10, 2027",
     "conferenceStart": "2027-08-08",
     "place": "Denver, Colorado, USA",
-    "timeline": [],
+    "timeline": [
+      {
+        "date": "2027-02-25",
+        "abstractDate": "2027-02-18",
+        "comment": "Mandatory paper registration requires title and abstract, not a PDF."
+      }
+    ],
     "acceptRates": [
       {
         "year": 2025,
@@ -43331,22 +43337,22 @@
     "projectedFrom": 2026
   },
   {
-    "id": "soups26-2028p",
+    "id": "soups27-2028p",
     "title": "SOUPS",
     "description": "Symposium On Usable Privacy and Security",
     "category": "SC",
     "rank": "C",
     "year": 2028,
-    "link": "https://soups.page/",
+    "link": "https://www.usenix.org/conference/soups2027",
     "timezone": "AoE",
-    "conferenceDate": "August 24-26, 2028",
-    "conferenceStart": "2028-08-24",
-    "place": "Hannover, Germany",
+    "conferenceDate": "August 8-10, 2028",
+    "conferenceStart": "2028-08-08",
+    "place": "Denver, Colorado, USA",
     "timeline": [
       {
-        "date": "2028-02-19",
-        "abstractDate": "2028-02-12",
-        "comment": ""
+        "date": "2028-02-25",
+        "abstractDate": "2028-02-18",
+        "comment": "Mandatory paper registration requires title and abstract, not a PDF."
       }
     ],
     "acceptRates": [
@@ -43376,7 +43382,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "spaa27-2028p",
@@ -53146,6 +53152,54 @@
         "rate": 30.1,
         "submitted": 491,
         "accepted": 148
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "soups27-2029p",
+    "title": "SOUPS",
+    "description": "Symposium On Usable Privacy and Security",
+    "category": "SC",
+    "rank": "C",
+    "year": 2029,
+    "link": "https://www.usenix.org/conference/soups2027",
+    "timezone": "AoE",
+    "conferenceDate": "August 8-10, 2029",
+    "conferenceStart": "2029-08-08",
+    "place": "Denver, Colorado, USA",
+    "timeline": [
+      {
+        "date": "2029-02-25",
+        "abstractDate": "2029-02-18",
+        "comment": "Mandatory paper registration requires title and abstract, not a PDF."
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2025,
+        "rate": 19.1,
+        "submitted": 157,
+        "accepted": 30
+      },
+      {
+        "year": 2024,
+        "rate": 21.2,
+        "submitted": 156,
+        "accepted": 33
+      },
+      {
+        "year": 2023,
+        "rate": 22.4,
+        "submitted": 147,
+        "accepted": 33
+      },
+      {
+        "year": 2022,
+        "rate": 27.8,
+        "submitted": 133,
+        "accepted": 37
       }
     ],
     "projected": true,
