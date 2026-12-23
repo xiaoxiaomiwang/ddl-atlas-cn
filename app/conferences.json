@@ -20968,7 +20968,13 @@
     "conferenceDate": "October 5-7, 2027",
     "conferenceStart": "2027-10-05",
     "place": "Hong Kong, China",
-    "timeline": [],
+    "timeline": [
+      {
+        "date": "2027-03-11",
+        "abstractDate": "2027-03-04",
+        "comment": ""
+      }
+    ],
     "acceptRates": [
       {
         "year": 2025,
@@ -48560,20 +48566,20 @@
     "projectedFrom": 2027
   },
   {
-    "id": "iccv25-2029p",
+    "id": "iccv27-2029p",
     "title": "ICCV",
     "description": "IEEE International Conference on Computer Vision",
     "category": "AI",
     "rank": "A",
     "year": 2029,
-    "link": "https://iccv.thecvf.com/Conferences/2025",
-    "timezone": "UTC+0",
-    "conferenceDate": "October 21-23, 2029",
-    "conferenceStart": "2029-10-21",
-    "place": "Honolulu, Hawaii (Hybrid)",
+    "link": "https://iccv.thecvf.com/Conferences/2027",
+    "timezone": "AoE",
+    "conferenceDate": "October 5-7, 2029",
+    "conferenceStart": "2029-10-05",
+    "place": "Hong Kong, China",
     "timeline": [
       {
-        "date": "2029-03-08",
+        "date": "2029-03-11",
         "abstractDate": "2029-03-04",
         "comment": ""
       }
@@ -48599,7 +48605,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2025
+    "projectedFrom": 2027
   },
   {
     "id": "icdar2027-2029p",
