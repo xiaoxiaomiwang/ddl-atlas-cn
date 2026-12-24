@@ -16738,10 +16738,16 @@
     "year": 2027,
     "link": "https://clef2027.clef-initiative.eu/",
     "timezone": "AoE",
-    "conferenceDate": "September 14-17, 2027",
-    "conferenceStart": "2027-09-14",
+    "conferenceDate": "September 7-10, 2027",
+    "conferenceStart": "2027-09-07",
     "place": "Bucharest, Romania",
-    "timeline": [],
+    "timeline": [
+      {
+        "date": "2027-05-18",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
     "acceptRates": []
   },
   {
@@ -18620,24 +18626,18 @@
     "projectedFrom": 2026
   },
   {
-    "id": "er26-2027p",
+    "id": "er27",
     "title": "ER",
     "description": "International Conference on Conceptual Modeling",
     "category": "DB",
     "rank": "C",
     "year": 2027,
-    "link": "https://www.er2026.org/",
+    "link": "https://er2027.dsi.uminho.pt/",
     "timezone": "AoE",
-    "conferenceDate": "October 6-8, 2027",
-    "conferenceStart": "2027-10-06",
-    "place": "St. John's, NL, Canada",
-    "timeline": [
-      {
-        "date": "2027-05-19",
-        "abstractDate": "2027-05-12",
-        "comment": "Main conference full and short papers; extended deadlines; abstract mandatory"
-      }
-    ],
+    "conferenceDate": "October 19-22, 2027",
+    "conferenceStart": "2027-10-19",
+    "place": "Guimarães, Portugal",
+    "timeline": [],
     "acceptRates": [
       {
         "year": 2026,
@@ -18645,9 +18645,7 @@
         "submitted": 104,
         "accepted": 33
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "esa2026-2027p",
@@ -19169,7 +19167,7 @@
     "year": 2027,
     "link": "https://2027.eurosys.org/",
     "timezone": "AoE",
-    "conferenceDate": "April 19-23, 2027",
+    "conferenceDate": "April 19-22, 2027",
     "conferenceStart": "2027-04-19",
     "place": "Rabat, Morocco",
     "timeline": [
@@ -31700,27 +31698,27 @@
     "projectedFrom": 2026
   },
   {
-    "id": "clef26-2028p",
+    "id": "clef27-2028p",
     "title": "CLEF",
     "description": "Conference and Labs of the Evaluation Forum",
     "category": "DB",
     "rank": "N",
     "year": 2028,
-    "link": "https://clef2026.clef-initiative.eu/",
+    "link": "https://clef2027.clef-initiative.eu/",
     "timezone": "AoE",
-    "conferenceDate": "September 21-24, 2028",
-    "conferenceStart": "2028-09-21",
-    "place": "Jena, Germany",
+    "conferenceDate": "September 7-10, 2028",
+    "conferenceStart": "2028-09-07",
+    "place": "Bucharest, Romania",
     "timeline": [
       {
-        "date": "2028-05-25",
+        "date": "2028-05-18",
         "abstractDate": "",
         "comment": ""
       }
     ],
     "acceptRates": [],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "cluster26-2028p",
@@ -34254,7 +34252,7 @@
     "year": 2028,
     "link": "https://2027.eurosys.org/",
     "timezone": "AoE",
-    "conferenceDate": "April 19-23, 2028",
+    "conferenceDate": "April 19-22, 2028",
     "conferenceStart": "2028-04-19",
     "place": "Rabat, Morocco",
     "timeline": [
@@ -45917,6 +45915,29 @@
     "projectedFrom": 2027
   },
   {
+    "id": "clef27-2029p",
+    "title": "CLEF",
+    "description": "Conference and Labs of the Evaluation Forum",
+    "category": "DB",
+    "rank": "N",
+    "year": 2029,
+    "link": "https://clef2027.clef-initiative.eu/",
+    "timezone": "AoE",
+    "conferenceDate": "September 7-10, 2029",
+    "conferenceStart": "2029-09-07",
+    "place": "Bucharest, Romania",
+    "timeline": [
+      {
+        "date": "2029-05-18",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
     "id": "codaspy2027-2029p",
     "title": "CODASPY",
     "description": "ACM Conference on Data and Application Security and Privacy",
@@ -47368,7 +47389,7 @@
     "year": 2029,
     "link": "https://2027.eurosys.org/",
     "timezone": "AoE",
-    "conferenceDate": "April 19-23, 2029",
+    "conferenceDate": "April 19-22, 2029",
     "conferenceStart": "2029-04-19",
     "place": "Rabat, Morocco",
     "timeline": [
