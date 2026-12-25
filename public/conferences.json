@@ -17063,8 +17063,8 @@
     "year": 2027,
     "link": "https://www.cs.vu.nl/~wanf/profactivities.html",
     "timezone": "AoE",
-    "conferenceDate": "September 6-10, 2027",
-    "conferenceStart": "2027-09-06",
+    "conferenceDate": "September 7-10, 2027",
+    "conferenceStart": "2027-09-07",
     "place": "Lucca, Italy",
     "timeline": [],
     "acceptRates": [
@@ -27673,6 +27673,11 @@
         "date": "2026-07-26",
         "abstractDate": "2026-07-19",
         "comment": "1st round of 2 total rounds"
+      },
+      {
+        "date": "2027-01-25",
+        "abstractDate": "2027-01-18",
+        "comment": "2nd round of 2 total rounds"
       }
     ],
     "acceptRates": [
@@ -36972,6 +36977,34 @@
     "projectedFrom": 2026
   },
   {
+    "id": "icpr28",
+    "title": "ICPR",
+    "description": "International Conference on Pattern Recognition",
+    "category": "AI",
+    "rank": "C",
+    "year": 2028,
+    "link": "https://icpr2028.org/",
+    "timezone": "AoE",
+    "conferenceDate": "August 20-24, 2028",
+    "conferenceStart": "2028-08-20",
+    "place": "Sydney, Australia",
+    "timeline": [],
+    "acceptRates": [
+      {
+        "year": 2024,
+        "rate": 44.3,
+        "submitted": 2135,
+        "accepted": 945
+      },
+      {
+        "year": 2022,
+        "rate": 46.3,
+        "submitted": 1547,
+        "accepted": 716
+      }
+    ]
+  },
+  {
     "id": "icra27-2028p",
     "title": "ICRA",
     "description": "IEEE International Conference on Robotics and Automation",
@@ -42912,6 +42945,11 @@
         "date": "2027-07-26",
         "abstractDate": "2027-07-19",
         "comment": "1st round of 2 total rounds"
+      },
+      {
+        "date": "2028-01-25",
+        "abstractDate": "2028-01-18",
+        "comment": "2nd round of 2 total rounds"
       }
     ],
     "acceptRates": [
@@ -52891,6 +52929,11 @@
         "date": "2028-07-26",
         "abstractDate": "2028-07-19",
         "comment": "1st round of 2 total rounds"
+      },
+      {
+        "date": "2029-01-25",
+        "abstractDate": "2029-01-18",
+        "comment": "2nd round of 2 total rounds"
       }
     ],
     "acceptRates": [
