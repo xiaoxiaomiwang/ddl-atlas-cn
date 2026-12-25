@@ -16688,24 +16688,18 @@
     "acceptRates": []
   },
   {
-    "id": "cikm26-2027p",
+    "id": "cikm27",
     "title": "CIKM",
     "description": "ACM International Conference on Information and Knowledge Management",
     "category": "DB",
     "rank": "B",
     "year": 2027,
-    "link": "https://cikm2026.diag.uniroma1.it/",
+    "link": "https://cikm2027.org/",
     "timezone": "AoE",
-    "conferenceDate": "November 9-11, 2027",
-    "conferenceStart": "2027-11-09",
-    "place": "Rome, Italy",
-    "timeline": [
-      {
-        "date": "2027-05-23",
-        "abstractDate": "2027-05-16",
-        "comment": ""
-      }
-    ],
+    "conferenceDate": "November 1-5, 2027",
+    "conferenceStart": "2027-11-01",
+    "place": "International Convention Centre Sydney, Sydney, Australia",
+    "timeline": [],
     "acceptRates": [
       {
         "year": 2025,
@@ -16725,9 +16719,7 @@
         "submitted": 1472,
         "accepted": 354
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "clef27",
@@ -29170,24 +29162,18 @@
     "projectedFrom": 2026
   },
   {
-    "id": "wise26-2027p",
+    "id": "wise27",
     "title": "WISE",
     "description": "International Conference on Web Information Systems Engineering",
     "category": "DB",
     "rank": "B",
     "year": 2027,
-    "link": "https://conferences.sigappfr.org/wise2026/",
+    "link": "https://www.wise-conferences.org/2027/index.html",
     "timezone": "AoE",
     "conferenceDate": "November 1-5, 2027",
     "conferenceStart": "2027-11-01",
-    "place": "Venice, Italy",
-    "timeline": [
-      {
-        "date": "2027-06-30",
-        "abstractDate": "",
-        "comment": "Extended submission deadline"
-      }
-    ],
+    "place": "Hangzhou, China",
+    "timeline": [],
     "acceptRates": [
       {
         "year": 2025,
@@ -29213,9 +29199,7 @@
         "submitted": 229,
         "accepted": 84
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "wsdm27",
