@@ -15968,24 +15968,18 @@
     ]
   },
   {
-    "id": "bmvc26-2027p",
+    "id": "bmvc27",
     "title": "BMVC",
     "description": "British Machine Vision Conference",
     "category": "AI",
     "rank": "C",
     "year": 2027,
-    "link": "https://bmvc2026.bmva.org/",
-    "timezone": "AoE",
-    "conferenceDate": "November 23-26, 2027",
-    "conferenceStart": "2027-11-23",
-    "place": "Lancaster, UK",
-    "timeline": [
-      {
-        "date": "2027-05-29",
-        "abstractDate": "2027-05-22",
-        "comment": ""
-      }
-    ],
+    "link": "https://bmvc2027.bmva.org/",
+    "timezone": "UTC+0",
+    "conferenceDate": "September 13-16, 2027",
+    "conferenceStart": "2027-09-13",
+    "place": "Bath, UK",
+    "timeline": [],
     "acceptRates": [
       {
         "year": 2026,
@@ -16011,9 +16005,7 @@
         "submitted": 815,
         "accepted": 267
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "bigdata26-2027p",
@@ -17579,20 +17571,20 @@
     ]
   },
   {
-    "id": "conll26-2027p",
+    "id": "conll27",
     "title": "CoNLL",
     "description": "Conference on Computational Natural Language Learning",
     "category": "AI",
     "rank": "C",
     "year": 2027,
-    "link": "https://www.conll.org/",
+    "link": "https://conll.org/",
     "timezone": "UTC-12",
-    "conferenceDate": "July 3 - 4, 2027",
-    "conferenceStart": "2027-07-03",
-    "place": "San Diego, California, United States",
+    "conferenceDate": "August 18-19, 2027",
+    "conferenceStart": "2027-08-18",
+    "place": "Kyoto, Japan",
     "timeline": [
       {
-        "date": "2027-02-19",
+        "date": "2027-03-18",
         "abstractDate": "",
         "comment": ""
       }
@@ -17622,9 +17614,7 @@
         "submitted": 143,
         "accepted": 40
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "corl26-2027p",
@@ -18523,27 +18513,22 @@
     ]
   },
   {
-    "id": "emnlp26-2027p",
+    "id": "emnlp27",
     "title": "EMNLP",
     "description": "The annual Conference on Empirical Methods in Natural Language Processing",
     "category": "AI",
     "rank": "B",
     "year": 2027,
-    "link": "https://2026.emnlp.org/",
+    "link": "https://2027.emnlp.org/",
     "timezone": "UTC-12",
-    "conferenceDate": "October 25-27, 2027",
-    "conferenceStart": "2027-10-25",
-    "place": "Budapest, Hungary (Hybrid)",
+    "conferenceDate": "November 2-7, 2027",
+    "conferenceStart": "2027-11-02",
+    "place": "Barceló Maya Riviera, Mexico",
     "timeline": [
       {
-        "date": "2027-05-25",
+        "date": "2027-04-05",
         "abstractDate": "",
         "comment": "ARR Submission"
-      },
-      {
-        "date": "2027-08-02",
-        "abstractDate": "",
-        "comment": "Commitment deadline for papers with ARR reviews and meta-reviews"
       }
     ],
     "acceptRates": [
@@ -18571,9 +18556,7 @@
         "submitted": 4190,
         "accepted": 829
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "emsoft26-2027p",
@@ -23557,7 +23540,13 @@
     "conferenceDate": "October 11-15, 2027",
     "conferenceStart": "2027-10-11",
     "place": "Kobe, Japan",
-    "timeline": [],
+    "timeline": [
+      {
+        "date": "2027-03-15",
+        "abstractDate": "2027-03-08",
+        "comment": "Tentative deadlines"
+      }
+    ],
     "acceptRates": [
       {
         "year": 2025,
@@ -32539,20 +32528,20 @@
     "projectedFrom": 2027
   },
   {
-    "id": "conll26-2028p",
+    "id": "conll27-2028p",
     "title": "CoNLL",
     "description": "Conference on Computational Natural Language Learning",
     "category": "AI",
     "rank": "C",
     "year": 2028,
-    "link": "https://www.conll.org/",
+    "link": "https://conll.org/",
     "timezone": "UTC-12",
-    "conferenceDate": "July 3 - 4, 2028",
-    "conferenceStart": "2028-07-03",
-    "place": "San Diego, California, United States",
+    "conferenceDate": "August 18-19, 2028",
+    "conferenceStart": "2028-08-18",
+    "place": "Kyoto, Japan",
     "timeline": [
       {
-        "date": "2028-02-19",
+        "date": "2028-03-18",
         "abstractDate": "",
         "comment": ""
       }
@@ -32584,7 +32573,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "corl26-2028p",
@@ -33579,27 +33568,22 @@
     "projectedFrom": 2026
   },
   {
-    "id": "emnlp26-2028p",
+    "id": "emnlp27-2028p",
     "title": "EMNLP",
     "description": "The annual Conference on Empirical Methods in Natural Language Processing",
     "category": "AI",
     "rank": "B",
     "year": 2028,
-    "link": "https://2026.emnlp.org/",
+    "link": "https://2027.emnlp.org/",
     "timezone": "UTC-12",
-    "conferenceDate": "October 25-27, 2028",
-    "conferenceStart": "2028-10-25",
-    "place": "Budapest, Hungary (Hybrid)",
+    "conferenceDate": "November 2-7, 2028",
+    "conferenceStart": "2028-11-02",
+    "place": "Barceló Maya Riviera, Mexico",
     "timeline": [
       {
-        "date": "2028-05-25",
+        "date": "2028-04-05",
         "abstractDate": "",
         "comment": "ARR Submission"
-      },
-      {
-        "date": "2028-08-02",
-        "abstractDate": "",
-        "comment": "Commitment deadline for papers with ARR reviews and meta-reviews"
       }
     ],
     "acceptRates": [
@@ -33629,7 +33613,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "emsoft26-2028p",
@@ -38628,22 +38612,22 @@
     "projectedFrom": 2027
   },
   {
-    "id": "ismar2026-2028p",
+    "id": "ismar2027-2028p",
     "title": "ISMAR",
     "description": "International Symposium on Mixed and Augmented Reality",
     "category": "CG",
     "rank": "B",
     "year": 2028,
-    "link": "https://www.ieeeismar.net/2026/",
+    "link": "https://www.ieeeismar.net/2027/",
     "timezone": "AoE",
-    "conferenceDate": "October 7-9, 2028",
-    "conferenceStart": "2028-10-07",
-    "place": "Bari, Italy",
+    "conferenceDate": "October 11-15, 2028",
+    "conferenceStart": "2028-10-11",
+    "place": "Kobe, Japan",
     "timeline": [
       {
-        "date": "2028-03-16",
-        "abstractDate": "2028-03-09",
-        "comment": ""
+        "date": "2028-03-15",
+        "abstractDate": "2028-03-08",
+        "comment": "Tentative deadlines"
       }
     ],
     "acceptRates": [
@@ -38673,7 +38657,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "ismb27-2028p",
@@ -46443,6 +46427,54 @@
     "projectedFrom": 2027
   },
   {
+    "id": "conll27-2029p",
+    "title": "CoNLL",
+    "description": "Conference on Computational Natural Language Learning",
+    "category": "AI",
+    "rank": "C",
+    "year": 2029,
+    "link": "https://conll.org/",
+    "timezone": "UTC-12",
+    "conferenceDate": "August 18-19, 2029",
+    "conferenceStart": "2029-08-18",
+    "place": "Kyoto, Japan",
+    "timeline": [
+      {
+        "date": "2029-03-18",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2026,
+        "rate": 18.3,
+        "submitted": 257,
+        "accepted": 47
+      },
+      {
+        "year": 2025,
+        "rate": 18.4,
+        "submitted": 217,
+        "accepted": 40
+      },
+      {
+        "year": 2024,
+        "rate": 41.2,
+        "submitted": 97,
+        "accepted": 40
+      },
+      {
+        "year": 2023,
+        "rate": 28.0,
+        "submitted": 143,
+        "accepted": 40
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
     "id": "dac27-2029p",
     "title": "DAC",
     "description": "Design Automation Conference",
@@ -47036,6 +47068,54 @@
         "rate": 25.0,
         "submitted": 108,
         "accepted": 27
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "emnlp27-2029p",
+    "title": "EMNLP",
+    "description": "The annual Conference on Empirical Methods in Natural Language Processing",
+    "category": "AI",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://2027.emnlp.org/",
+    "timezone": "UTC-12",
+    "conferenceDate": "November 2-7, 2029",
+    "conferenceStart": "2029-11-02",
+    "place": "Barceló Maya Riviera, Mexico",
+    "timeline": [
+      {
+        "date": "2029-04-05",
+        "abstractDate": "",
+        "comment": "ARR Submission"
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2025,
+        "rate": 22.2,
+        "submitted": 8174,
+        "accepted": 1811
+      },
+      {
+        "year": 2024,
+        "rate": 20.8,
+        "submitted": 6105,
+        "accepted": 1271
+      },
+      {
+        "year": 2023,
+        "rate": 21.3,
+        "submitted": 4909,
+        "accepted": 1047
+      },
+      {
+        "year": 2022,
+        "rate": 19.8,
+        "submitted": 4190,
+        "accepted": 829
       }
     ],
     "projected": true,
@@ -50358,6 +50438,54 @@
         "rate": 68.9,
         "submitted": 822,
         "accepted": 566
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "ismar2027-2029p",
+    "title": "ISMAR",
+    "description": "International Symposium on Mixed and Augmented Reality",
+    "category": "CG",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://www.ieeeismar.net/2027/",
+    "timezone": "AoE",
+    "conferenceDate": "October 11-15, 2029",
+    "conferenceStart": "2029-10-11",
+    "place": "Kobe, Japan",
+    "timeline": [
+      {
+        "date": "2029-03-15",
+        "abstractDate": "2029-03-08",
+        "comment": "Tentative deadlines"
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2025,
+        "rate": 28.4,
+        "submitted": 763,
+        "accepted": 217
+      },
+      {
+        "year": 2024,
+        "rate": 30.4,
+        "submitted": 437,
+        "accepted": 133
+      },
+      {
+        "year": 2023,
+        "rate": 32.2,
+        "submitted": 397,
+        "accepted": 128
+      },
+      {
+        "year": 2022,
+        "rate": 21.1,
+        "submitted": 441,
+        "accepted": 93
       }
     ],
     "projected": true,
