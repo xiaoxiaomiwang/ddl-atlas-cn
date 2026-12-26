@@ -2976,7 +2976,7 @@
     "category": "AI",
     "rank": "C",
     "year": 2026,
-    "link": "https://www.conll.org/",
+    "link": "https://www.conll.org/2026",
     "timezone": "UTC-12",
     "conferenceDate": "July 3 - 4, 2026",
     "conferenceStart": "2026-07-03",
@@ -17577,7 +17577,7 @@
     "category": "AI",
     "rank": "C",
     "year": 2027,
-    "link": "https://conll.org/",
+    "link": "https://www.conll.org/2027",
     "timezone": "UTC-12",
     "conferenceDate": "August 18-19, 2027",
     "conferenceStart": "2027-08-18",
@@ -32534,7 +32534,7 @@
     "category": "AI",
     "rank": "C",
     "year": 2028,
-    "link": "https://conll.org/",
+    "link": "https://www.conll.org/2027",
     "timezone": "UTC-12",
     "conferenceDate": "August 18-19, 2028",
     "conferenceStart": "2028-08-18",
@@ -44026,79 +44026,18 @@
     "projectedFrom": 2026
   },
   {
-    "id": "vldb27-2028p",
+    "id": "vldb28",
     "title": "VLDB",
     "description": "International Conference on Very Large Data Bases",
     "category": "DB",
     "rank": "A",
     "year": 2028,
-    "link": "https://www.vldb.org/2027/",
-    "timezone": "PT",
-    "conferenceDate": "August 23 - August 27, 2028",
-    "conferenceStart": "2028-08-23",
-    "place": "Athens, Greece",
-    "timeline": [
-      {
-        "date": "2027-04-01",
-        "abstractDate": "2027-03-25",
-        "comment": ""
-      },
-      {
-        "date": "2027-05-01",
-        "abstractDate": "2027-04-25",
-        "comment": ""
-      },
-      {
-        "date": "2027-06-01",
-        "abstractDate": "2027-05-25",
-        "comment": ""
-      },
-      {
-        "date": "2027-07-01",
-        "abstractDate": "2027-06-25",
-        "comment": ""
-      },
-      {
-        "date": "2027-08-01",
-        "abstractDate": "2027-07-25",
-        "comment": ""
-      },
-      {
-        "date": "2027-09-01",
-        "abstractDate": "2027-08-25",
-        "comment": ""
-      },
-      {
-        "date": "2027-10-01",
-        "abstractDate": "2027-09-25",
-        "comment": ""
-      },
-      {
-        "date": "2027-11-01",
-        "abstractDate": "2027-10-25",
-        "comment": ""
-      },
-      {
-        "date": "2027-12-01",
-        "abstractDate": "2027-11-25",
-        "comment": ""
-      },
-      {
-        "date": "2028-01-01",
-        "abstractDate": "2027-12-25",
-        "comment": ""
-      },
-      {
-        "date": "2028-02-01",
-        "abstractDate": "2028-01-25",
-        "comment": ""
-      },
-      {
-        "date": "2028-03-01",
-        "abstractDate": "2028-02-25",
-        "comment": ""
-      }
-    ],
+    "link": "https://www.vldb.org/2028/",
+    "timezone": "AoE",
+    "conferenceDate": "August 28 - September 1, 2028",
+    "conferenceStart": "2028-08-28",
+    "place": "Marrakech, Morocco",
+    "timeline": [],
     "acceptRates": [
       {
         "year": 2024,
@@ -44124,9 +44063,7 @@
         "submitted": 882,
         "accepted": 212
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2027
+    ]
   },
   {
     "id": "vmcai27-2028p",
@@ -46433,7 +46370,7 @@
     "category": "AI",
     "rank": "C",
     "year": 2029,
-    "link": "https://conll.org/",
+    "link": "https://www.conll.org/2027",
     "timezone": "UTC-12",
     "conferenceDate": "August 18-19, 2029",
     "conferenceStart": "2029-08-18",
