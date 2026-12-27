@@ -15371,6 +15371,34 @@
     "projectedFrom": 2026
   },
   {
+    "id": "appt2027",
+    "title": "APPT",
+    "description": "International Symposium on Advanced Parallel Programming Technologies",
+    "category": "DS",
+    "rank": "C",
+    "year": 2027,
+    "link": "https://www.appt-conference.com/2027",
+    "timezone": "AoE",
+    "conferenceDate": "August 5-8, 2027",
+    "conferenceStart": "2027-08-05",
+    "place": "Jeju, Republic of Korea",
+    "timeline": [],
+    "acceptRates": [
+      {
+        "year": 2025,
+        "rate": 36.5,
+        "submitted": 74,
+        "accepted": 27
+      },
+      {
+        "year": 2023,
+        "rate": 49.0,
+        "submitted": 49,
+        "accepted": 24
+      }
+    ]
+  },
+  {
     "id": "apsec26-2027p",
     "title": "APSEC",
     "description": "Asia-Pacific Software Engineering Conference",
@@ -23508,7 +23536,7 @@
     "place": "Sorrento, Italy",
     "timeline": [
       {
-        "date": "2027-01-10",
+        "date": "2027-01-15",
         "abstractDate": "",
         "comment": ""
       }
@@ -38589,7 +38617,7 @@
     "place": "Sorrento, Italy",
     "timeline": [
       {
-        "date": "2028-01-10",
+        "date": "2028-01-15",
         "abstractDate": "",
         "comment": ""
       }
@@ -50358,7 +50386,7 @@
     "place": "Sorrento, Italy",
     "timeline": [
       {
-        "date": "2029-01-10",
+        "date": "2029-01-15",
         "abstractDate": "",
         "comment": ""
       }
