@@ -16763,27 +16763,19 @@
     "acceptRates": []
   },
   {
-    "id": "cluster26-2027p",
+    "id": "cluster27",
     "title": "CLUSTER",
     "description": "IEEE International Conference on Cluster Computing",
     "category": "DS",
     "rank": "B",
     "year": 2027,
-    "link": "https://clustercomp.org/2026",
+    "link": "https://clustercomp.org/2027/",
     "timezone": "AoE",
-    "conferenceDate": "September 23-25, 2027",
-    "conferenceStart": "2027-09-23",
-    "place": "Alexandria, Virginia, USA",
-    "timeline": [
-      {
-        "date": "2027-05-07",
-        "abstractDate": "2027-05-07",
-        "comment": ""
-      }
-    ],
-    "acceptRates": [],
-    "projected": true,
-    "projectedFrom": 2026
+    "conferenceDate": "September 21-24, 2027",
+    "conferenceStart": "2027-09-21",
+    "place": "Rennes, France",
+    "timeline": [],
+    "acceptRates": []
   },
   {
     "id": "cns26-2027p",
@@ -16885,7 +16877,7 @@
     "acceptRates": []
   },
   {
-    "id": "codesisss26-2027p",
+    "id": "codesisss27",
     "title": "CODES+ISSS",
     "description": "International Conference on Hardware/Software Co-design and System Synthesis",
     "category": "DS",
@@ -16893,19 +16885,17 @@
     "year": 2027,
     "link": "https://esweek.org/codes_isss_cfp/",
     "timezone": "AoE",
-    "conferenceDate": "October 4-9, 2027",
-    "conferenceStart": "2027-10-04",
-    "place": "Barcelona, Spain",
+    "conferenceDate": "October 10-15, 2027",
+    "conferenceStart": "2027-10-10",
+    "place": "Long Beach, California, USA",
     "timeline": [
       {
-        "date": "2027-03-30",
-        "abstractDate": "2027-03-23",
+        "date": "2027-03-29",
+        "abstractDate": "2027-03-22",
         "comment": ""
       }
     ],
-    "acceptRates": [],
-    "projected": true,
-    "projectedFrom": 2026
+    "acceptRates": []
   },
   {
     "id": "coling27",
@@ -18471,7 +18461,13 @@
     "conferenceDate": "July 5-9, 2027",
     "conferenceStart": "2027-07-05",
     "place": "Limassol, Cyprus",
-    "timeline": [],
+    "timeline": [
+      {
+        "date": "2027-02-24",
+        "abstractDate": "",
+        "comment": "Conference papers"
+      }
+    ],
     "acceptRates": []
   },
   {
@@ -18587,7 +18583,7 @@
     ]
   },
   {
-    "id": "emsoft26-2027p",
+    "id": "emsoft27",
     "title": "EMSOFT",
     "description": "International Conference on Embedded Software",
     "category": "MX",
@@ -18595,13 +18591,13 @@
     "year": 2027,
     "link": "https://esweek.org/emsoft/",
     "timezone": "AoE",
-    "conferenceDate": "October 5-7, 2027",
-    "conferenceStart": "2027-10-05",
-    "place": "Barcelona, Spain",
+    "conferenceDate": "October 10-15, 2027",
+    "conferenceStart": "2027-10-10",
+    "place": "Long Beach, California, USA",
     "timeline": [
       {
-        "date": "2027-03-30",
-        "abstractDate": "2027-03-23",
+        "date": "2027-03-29",
+        "abstractDate": "2027-03-22",
         "comment": ""
       }
     ],
@@ -18624,9 +18620,7 @@
         "submitted": 90,
         "accepted": 21
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "er27",
@@ -31851,7 +31845,7 @@
     "projectedFrom": 2027
   },
   {
-    "id": "codesisss26-2028p",
+    "id": "codesisss27-2028p",
     "title": "CODES+ISSS",
     "description": "International Conference on Hardware/Software Co-design and System Synthesis",
     "category": "DS",
@@ -31859,19 +31853,19 @@
     "year": 2028,
     "link": "https://esweek.org/codes_isss_cfp/",
     "timezone": "AoE",
-    "conferenceDate": "October 4-9, 2028",
-    "conferenceStart": "2028-10-04",
-    "place": "Barcelona, Spain",
+    "conferenceDate": "October 10-15, 2028",
+    "conferenceStart": "2028-10-10",
+    "place": "Long Beach, California, USA",
     "timeline": [
       {
-        "date": "2028-03-30",
-        "abstractDate": "2028-03-23",
+        "date": "2028-03-29",
+        "abstractDate": "2028-03-22",
         "comment": ""
       }
     ],
     "acceptRates": [],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "colm26-2028p",
@@ -33497,27 +33491,27 @@
     "projectedFrom": 2027
   },
   {
-    "id": "ecscw26-2028p",
+    "id": "ecscw27-2028p",
     "title": "ECSCW",
     "description": "European Conference on Computer Supported Cooperative Work",
     "category": "HI",
     "rank": "B",
     "year": 2028,
-    "link": "https://ecscw.eusset.eu/2026",
+    "link": "https://ecscw.eusset.eu/2027/",
     "timezone": "AoE",
-    "conferenceDate": "July 1-3, 2028",
-    "conferenceStart": "2028-07-01",
-    "place": "Munich, Germany",
+    "conferenceDate": "July 5-9, 2028",
+    "conferenceStart": "2028-07-05",
+    "place": "Limassol, Cyprus",
     "timeline": [
       {
-        "date": "2028-03-06",
+        "date": "2028-02-24",
         "abstractDate": "",
-        "comment": ""
+        "comment": "Conference papers"
       }
     ],
     "acceptRates": [],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "edbt27-2028p",
@@ -33644,7 +33638,7 @@
     "projectedFrom": 2027
   },
   {
-    "id": "emsoft26-2028p",
+    "id": "emsoft27-2028p",
     "title": "EMSOFT",
     "description": "International Conference on Embedded Software",
     "category": "MX",
@@ -33652,13 +33646,13 @@
     "year": 2028,
     "link": "https://esweek.org/emsoft/",
     "timezone": "AoE",
-    "conferenceDate": "October 5-7, 2028",
-    "conferenceStart": "2028-10-05",
-    "place": "Barcelona, Spain",
+    "conferenceDate": "October 10-15, 2028",
+    "conferenceStart": "2028-10-10",
+    "place": "Long Beach, California, USA",
     "timeline": [
       {
-        "date": "2028-03-30",
-        "abstractDate": "2028-03-23",
+        "date": "2028-03-29",
+        "abstractDate": "2028-03-22",
         "comment": ""
       }
     ],
@@ -33683,7 +33677,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "er26-2028p",
@@ -45932,6 +45926,29 @@
     "projectedFrom": 2027
   },
   {
+    "id": "codesisss27-2029p",
+    "title": "CODES+ISSS",
+    "description": "International Conference on Hardware/Software Co-design and System Synthesis",
+    "category": "DS",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://esweek.org/codes_isss_cfp/",
+    "timezone": "AoE",
+    "conferenceDate": "October 10-15, 2029",
+    "conferenceStart": "2029-10-10",
+    "place": "Long Beach, California, USA",
+    "timeline": [
+      {
+        "date": "2029-03-29",
+        "abstractDate": "2029-03-22",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
     "id": "coling27-2029p",
     "title": "COLING",
     "description": "International Conference on Computational Linguistics",
@@ -46999,6 +47016,29 @@
     "projectedFrom": 2027
   },
   {
+    "id": "ecscw27-2029p",
+    "title": "ECSCW",
+    "description": "European Conference on Computer Supported Cooperative Work",
+    "category": "HI",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://ecscw.eusset.eu/2027/",
+    "timezone": "AoE",
+    "conferenceDate": "July 5-9, 2029",
+    "conferenceStart": "2029-07-05",
+    "place": "Limassol, Cyprus",
+    "timeline": [
+      {
+        "date": "2029-02-24",
+        "abstractDate": "",
+        "comment": "Conference papers"
+      }
+    ],
+    "acceptRates": [],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
     "id": "edbt27-2029p",
     "title": "EDBT",
     "description": "International Conference on Extending Database Technology",
@@ -47081,6 +47121,48 @@
         "rate": 19.8,
         "submitted": 4190,
         "accepted": 829
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "emsoft27-2029p",
+    "title": "EMSOFT",
+    "description": "International Conference on Embedded Software",
+    "category": "MX",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://esweek.org/emsoft/",
+    "timezone": "AoE",
+    "conferenceDate": "October 10-15, 2029",
+    "conferenceStart": "2029-10-10",
+    "place": "Long Beach, California, USA",
+    "timeline": [
+      {
+        "date": "2029-03-29",
+        "abstractDate": "2029-03-22",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2026,
+        "rate": 26.6,
+        "submitted": 184,
+        "accepted": 49
+      },
+      {
+        "year": 2025,
+        "rate": 27.0,
+        "submitted": 100,
+        "accepted": 27
+      },
+      {
+        "year": 2023,
+        "rate": 23.3,
+        "submitted": 90,
+        "accepted": 21
       }
     ],
     "projected": true,
