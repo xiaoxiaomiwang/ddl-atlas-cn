@@ -8885,12 +8885,12 @@
     "year": 2026,
     "link": "https://ieee-ai-for-science.org/2026/ispa/",
     "timezone": "AoE",
-    "conferenceDate": "December 27-30, 2026",
+    "conferenceDate": "December 27-31, 2026",
     "conferenceStart": "2026-12-27",
     "place": "Kuala Lumpur, Malaysia",
     "timeline": [
       {
-        "date": "2026-09-30",
+        "date": "2026-10-15",
         "abstractDate": "",
         "comment": ""
       }
@@ -21925,27 +21925,19 @@
     ]
   },
   {
-    "id": "icpp26-2027p",
+    "id": "icpp27",
     "title": "ICPP",
     "description": "International Conference on Parallel Processing",
     "category": "DS",
     "rank": "B",
     "year": 2027,
-    "link": "https://icpp2026.github.io/",
+    "link": "https://icpp2027.github.io/",
     "timezone": "AoE",
-    "conferenceDate": "September 29-October 1, 2027",
-    "conferenceStart": "2027-09-29",
-    "place": "Singapore",
-    "timeline": [
-      {
-        "date": "2027-05-01",
-        "abstractDate": "2027-04-24",
-        "comment": ""
-      }
-    ],
-    "acceptRates": [],
-    "projected": true,
-    "projectedFrom": 2026
+    "conferenceDate": "September 13-17, 2027",
+    "conferenceStart": "2027-09-13",
+    "place": "Sapporo, Japan",
+    "timeline": [],
+    "acceptRates": []
   },
   {
     "id": "icpr27",
@@ -23643,12 +23635,12 @@
     "year": 2027,
     "link": "https://ieee-ai-for-science.org/2026/ispa/",
     "timezone": "AoE",
-    "conferenceDate": "December 27-30, 2027",
+    "conferenceDate": "December 27-31, 2027",
     "conferenceStart": "2027-12-27",
     "place": "Kuala Lumpur, Malaysia",
     "timeline": [
       {
-        "date": "2027-09-30",
+        "date": "2027-10-15",
         "abstractDate": "",
         "comment": ""
       }
@@ -23921,7 +23913,7 @@
     ]
   },
   {
-    "id": "itc2026-2027p",
+    "id": "itc2027",
     "title": "ITC",
     "description": "International Test Conference",
     "category": "DS",
@@ -23929,13 +23921,13 @@
     "year": 2027,
     "link": "https://www.itctestweek.org/",
     "timezone": "AoE",
-    "conferenceDate": "October 11-16, 2027",
-    "conferenceStart": "2027-10-11",
+    "conferenceDate": "October 10-15, 2027",
+    "conferenceStart": "2027-10-10",
     "place": "Grand Hyatt San Antonio Riverwalk, TX, USA",
     "timeline": [
       {
-        "date": "2027-04-24",
-        "abstractDate": "2027-03-20",
+        "date": "2027-04-09",
+        "abstractDate": "2027-03-05",
         "comment": ""
       }
     ],
@@ -23958,9 +23950,7 @@
         "submitted": 162,
         "accepted": 30
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "itc-asia2026-2027p",
@@ -24180,27 +24170,25 @@
     "projectedFrom": 2026
   },
   {
-    "id": "jcc2026-2027p",
+    "id": "jcc2027",
     "title": "JCC",
     "description": "International Conference on JointCloud Computing",
     "category": "DS",
     "rank": "C",
     "year": 2027,
-    "link": "https://jointcloud.cloud",
+    "link": "https://ieee-cisose-congress.org/2027/jcc/",
     "timezone": "AoE",
-    "conferenceDate": "Jul 27-30, 2027",
-    "conferenceStart": "2027-07-27",
-    "place": "TBD",
+    "conferenceDate": "June 8-11, 2027",
+    "conferenceStart": "2027-06-08",
+    "place": "Oxford Brookes University, Oxford, UK",
     "timeline": [
       {
-        "date": "2027-04-15",
-        "abstractDate": "2027-04-10",
-        "comment": ""
+        "date": "2027-02-01",
+        "abstractDate": "2027-01-25",
+        "comment": "Regular research papers"
       }
     ],
-    "acceptRates": [],
-    "projected": true,
-    "projectedFrom": 2026
+    "acceptRates": []
   },
   {
     "id": "krd27",
@@ -38730,12 +38718,12 @@
     "year": 2028,
     "link": "https://ieee-ai-for-science.org/2026/ispa/",
     "timezone": "AoE",
-    "conferenceDate": "December 27-30, 2028",
+    "conferenceDate": "December 27-31, 2028",
     "conferenceStart": "2028-12-27",
     "place": "Kuala Lumpur, Malaysia",
     "timeline": [
       {
-        "date": "2028-09-30",
+        "date": "2028-10-15",
         "abstractDate": "",
         "comment": ""
       }
@@ -39030,7 +39018,7 @@
     "projectedFrom": 2026
   },
   {
-    "id": "itc2026-2028p",
+    "id": "itc2027-2028p",
     "title": "ITC",
     "description": "International Test Conference",
     "category": "DS",
@@ -39038,13 +39026,13 @@
     "year": 2028,
     "link": "https://www.itctestweek.org/",
     "timezone": "AoE",
-    "conferenceDate": "October 11-16, 2028",
-    "conferenceStart": "2028-10-11",
+    "conferenceDate": "October 10-15, 2028",
+    "conferenceStart": "2028-10-10",
     "place": "Grand Hyatt San Antonio Riverwalk, TX, USA",
     "timeline": [
       {
-        "date": "2028-04-24",
-        "abstractDate": "2028-03-20",
+        "date": "2028-04-09",
+        "abstractDate": "2028-03-05",
         "comment": ""
       }
     ],
@@ -39069,7 +39057,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "itc-asia2026-2028p",
@@ -39297,27 +39285,27 @@
     "projectedFrom": 2026
   },
   {
-    "id": "jcc2026-2028p",
+    "id": "jcc2027-2028p",
     "title": "JCC",
     "description": "International Conference on JointCloud Computing",
     "category": "DS",
     "rank": "C",
     "year": 2028,
-    "link": "https://jointcloud.cloud",
+    "link": "https://ieee-cisose-congress.org/2027/jcc/",
     "timezone": "AoE",
-    "conferenceDate": "Jul 27-30, 2028",
-    "conferenceStart": "2028-07-27",
-    "place": "TBD",
+    "conferenceDate": "June 8-11, 2028",
+    "conferenceStart": "2028-06-08",
+    "place": "Oxford Brookes University, Oxford, UK",
     "timeline": [
       {
-        "date": "2028-04-15",
-        "abstractDate": "2028-04-10",
-        "comment": ""
+        "date": "2028-02-01",
+        "abstractDate": "2028-01-25",
+        "comment": "Regular research papers"
       }
     ],
     "acceptRates": [],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "krd27-2028p",
@@ -50723,6 +50711,48 @@
     "projectedFrom": 2027
   },
   {
+    "id": "itc2027-2029p",
+    "title": "ITC",
+    "description": "International Test Conference",
+    "category": "DS",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://www.itctestweek.org/",
+    "timezone": "AoE",
+    "conferenceDate": "October 10-15, 2029",
+    "conferenceStart": "2029-10-10",
+    "place": "Grand Hyatt San Antonio Riverwalk, TX, USA",
+    "timeline": [
+      {
+        "date": "2029-04-09",
+        "abstractDate": "2029-03-05",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2025,
+        "rate": 24.4,
+        "submitted": 164,
+        "accepted": 40
+      },
+      {
+        "year": 2024,
+        "rate": 23.2,
+        "submitted": 155,
+        "accepted": 36
+      },
+      {
+        "year": 2023,
+        "rate": 18.5,
+        "submitted": 162,
+        "accepted": 30
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
     "id": "iui27-2029p",
     "title": "IUI",
     "description": "ACM Conference on Intelligent User Interfaces",
@@ -50867,6 +50897,29 @@
         "accepted": 1097
       }
     ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "jcc2027-2029p",
+    "title": "JCC",
+    "description": "International Conference on JointCloud Computing",
+    "category": "DS",
+    "rank": "C",
+    "year": 2029,
+    "link": "https://ieee-cisose-congress.org/2027/jcc/",
+    "timezone": "AoE",
+    "conferenceDate": "June 8-11, 2029",
+    "conferenceStart": "2029-06-08",
+    "place": "Oxford Brookes University, Oxford, UK",
+    "timeline": [
+      {
+        "date": "2029-02-01",
+        "abstractDate": "2029-01-25",
+        "comment": "Regular research papers"
+      }
+    ],
+    "acceptRates": [],
     "projected": true,
     "projectedFrom": 2027
   },
