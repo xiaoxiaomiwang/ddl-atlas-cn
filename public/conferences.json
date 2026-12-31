@@ -16552,14 +16552,9 @@
         "comment": "Schedule for TCHES Volume 2027/2"
       },
       {
-        "date": "2027-01-15",
+        "date": "2027-02-15",
         "abstractDate": "",
-        "comment": "Schedule for TCHES Volume 2027/3"
-      },
-      {
-        "date": "2027-04-15",
-        "abstractDate": "",
-        "comment": "Schedule for TCHES Volume 2027/4"
+        "comment": "Schedule for TCHES Volume 2027/3 (final regular issue; Issue 4 submission cancelled; other dates tentative)"
       }
     ],
     "acceptRates": [
@@ -17514,20 +17509,20 @@
     ]
   },
   {
-    "id": "cloud26-2027p",
+    "id": "cloud27",
     "title": "Cloud",
     "description": "IEEE International Conference on Cloud Computing",
     "category": "MX",
     "rank": "C",
     "year": 2027,
-    "link": "https://services.conferences.computer.org/2026/cloud/",
+    "link": "https://services.conferences.computer.org/2027/cloud-2027/",
     "timezone": "AoE",
-    "conferenceDate": "July 13-17, 2027",
-    "conferenceStart": "2027-07-13",
-    "place": "Sydney, Australia",
+    "conferenceDate": "July 5-9, 2027",
+    "conferenceStart": "2027-07-05",
+    "place": "Abu Dhabi, UAE",
     "timeline": [
       {
-        "date": "2027-03-22",
+        "date": "2027-03-03",
         "abstractDate": "",
         "comment": ""
       }
@@ -17545,9 +17540,7 @@
         "submitted": 105,
         "accepted": 25
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "conext27",
@@ -22367,20 +22360,20 @@
     "projectedFrom": 2026
   },
   {
-    "id": "icws26-2027p",
+    "id": "icws27",
     "title": "ICWS",
     "description": "IEEE International Conference on Web Services (Research Track)",
     "category": "SE",
     "rank": "B",
     "year": 2027,
-    "link": "https://services.conferences.computer.org/2026/icws-2026/",
+    "link": "https://services.conferences.computer.org/2027/icws-2027/",
     "timezone": "AoE",
-    "conferenceDate": "July 13-18, 2027",
-    "conferenceStart": "2027-07-13",
-    "place": "Sydney, Australia",
+    "conferenceDate": "July 5-9, 2027",
+    "conferenceStart": "2027-07-05",
+    "place": "Abu Dhabi, UAE",
     "timeline": [
       {
-        "date": "2027-03-22",
+        "date": "2027-03-03",
         "abstractDate": "",
         "comment": ""
       }
@@ -22410,9 +22403,7 @@
         "submitted": 170,
         "accepted": 21
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "icwsm2027",
@@ -25935,21 +25926,21 @@
     ]
   },
   {
-    "id": "podc26-2027p",
+    "id": "podc27",
     "title": "PODC",
     "description": "ACM Symposium on Principles of Distributed Computing",
     "category": "DS",
     "rank": "B",
     "year": 2027,
-    "link": "https://www.podc.org/podc2026/",
+    "link": "https://www.podc.org/podc2027/",
     "timezone": "AoE",
-    "conferenceDate": "July 7-9, 2027",
-    "conferenceStart": "2027-07-07",
-    "place": "Egham, England",
+    "conferenceDate": "June 21-25, 2027",
+    "conferenceStart": "2027-06-21",
+    "place": "Reykjavik University, Reykjavik, Iceland",
     "timeline": [
       {
-        "date": "2027-02-16",
-        "abstractDate": "2027-02-11",
+        "date": "2027-02-08",
+        "abstractDate": "2027-02-02",
         "comment": ""
       }
     ],
@@ -25960,9 +25951,7 @@
         "submitted": 172,
         "accepted": 44
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "pods27",
@@ -26304,21 +26293,21 @@
     "projectedFrom": 2026
   },
   {
-    "id": "qrs26-2027p",
+    "id": "qrs27",
     "title": "QRS",
     "description": "IEEE International Conference on Software Quality, Reliability and Security",
     "category": "SE",
     "rank": "C",
     "year": 2027,
-    "link": "https://qrs26.techconf.org/",
+    "link": "https://qrs27.techconf.org/",
     "timezone": "AoE",
-    "conferenceDate": "July 22-25, 2027",
-    "conferenceStart": "2027-07-22",
-    "place": "University of Florence, Florence, Italy",
+    "conferenceDate": "July 20-22, 2027",
+    "conferenceStart": "2027-07-20",
+    "place": "Paris, France",
     "timeline": [
       {
-        "date": "2027-04-22",
-        "abstractDate": "2027-04-08",
+        "date": "2027-04-20",
+        "abstractDate": "2027-04-06",
         "comment": ""
       }
     ],
@@ -26347,9 +26336,7 @@
         "submitted": 230,
         "accepted": 54
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "raid26-2027p",
@@ -27313,6 +27300,46 @@
     ],
     "projected": true,
     "projectedFrom": 2026
+  },
+  {
+    "id": "sec2027",
+    "title": "SEC",
+    "description": "ACM/IEEE Symposium on Edge Computing",
+    "category": "DS",
+    "rank": "C",
+    "year": 2027,
+    "link": "https://www.acm-ieee-sec.org/2027/",
+    "timezone": "AoE",
+    "conferenceDate": "TBD",
+    "conferenceStart": "",
+    "place": "Duke University, Durham, North Carolina, USA",
+    "timeline": [],
+    "acceptRates": [
+      {
+        "year": 2026,
+        "rate": 23.8,
+        "submitted": 164,
+        "accepted": 39
+      },
+      {
+        "year": 2025,
+        "rate": 25.2,
+        "submitted": 111,
+        "accepted": 28
+      },
+      {
+        "year": 2024,
+        "rate": 27.9,
+        "submitted": 122,
+        "accepted": 34
+      },
+      {
+        "year": 2022,
+        "rate": 22.8,
+        "submitted": 127,
+        "accepted": 29
+      }
+    ]
   },
   {
     "id": "sec27",
@@ -31472,14 +31499,9 @@
         "comment": "Schedule for TCHES Volume 2027/2"
       },
       {
-        "date": "2028-01-15",
+        "date": "2028-02-15",
         "abstractDate": "",
-        "comment": "Schedule for TCHES Volume 2027/3"
-      },
-      {
-        "date": "2028-04-15",
-        "abstractDate": "",
-        "comment": "Schedule for TCHES Volume 2027/4"
+        "comment": "Schedule for TCHES Volume 2027/3 (final regular issue; Issue 4 submission cancelled; other dates tentative)"
       }
     ],
     "acceptRates": [
@@ -32453,20 +32475,20 @@
     "projectedFrom": 2027
   },
   {
-    "id": "cloud26-2028p",
+    "id": "cloud27-2028p",
     "title": "Cloud",
     "description": "IEEE International Conference on Cloud Computing",
     "category": "MX",
     "rank": "C",
     "year": 2028,
-    "link": "https://services.conferences.computer.org/2026/cloud/",
+    "link": "https://services.conferences.computer.org/2027/cloud-2027/",
     "timezone": "AoE",
-    "conferenceDate": "July 13-17, 2028",
-    "conferenceStart": "2028-07-13",
-    "place": "Sydney, Australia",
+    "conferenceDate": "July 5-9, 2028",
+    "conferenceStart": "2028-07-05",
+    "place": "Abu Dhabi, UAE",
     "timeline": [
       {
-        "date": "2028-03-22",
+        "date": "2028-03-03",
         "abstractDate": "",
         "comment": ""
       }
@@ -32486,7 +32508,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "conext27-2028p",
@@ -37396,20 +37418,20 @@
     "projectedFrom": 2026
   },
   {
-    "id": "icws26-2028p",
+    "id": "icws27-2028p",
     "title": "ICWS",
     "description": "IEEE International Conference on Web Services (Research Track)",
     "category": "SE",
     "rank": "B",
     "year": 2028,
-    "link": "https://services.conferences.computer.org/2026/icws-2026/",
+    "link": "https://services.conferences.computer.org/2027/icws-2027/",
     "timezone": "AoE",
-    "conferenceDate": "July 13-18, 2028",
-    "conferenceStart": "2028-07-13",
-    "place": "Sydney, Australia",
+    "conferenceDate": "July 5-9, 2028",
+    "conferenceStart": "2028-07-05",
+    "place": "Abu Dhabi, UAE",
     "timeline": [
       {
-        "date": "2028-03-22",
+        "date": "2028-03-03",
         "abstractDate": "",
         "comment": ""
       }
@@ -37441,7 +37463,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "icwsm2027-2028p",
@@ -41099,21 +41121,21 @@
     "projectedFrom": 2027
   },
   {
-    "id": "podc26-2028p",
+    "id": "podc27-2028p",
     "title": "PODC",
     "description": "ACM Symposium on Principles of Distributed Computing",
     "category": "DS",
     "rank": "B",
     "year": 2028,
-    "link": "https://www.podc.org/podc2026/",
+    "link": "https://www.podc.org/podc2027/",
     "timezone": "AoE",
-    "conferenceDate": "July 7-9, 2028",
-    "conferenceStart": "2028-07-07",
-    "place": "Egham, England",
+    "conferenceDate": "June 21-25, 2028",
+    "conferenceStart": "2028-06-21",
+    "place": "Reykjavik University, Reykjavik, Iceland",
     "timeline": [
       {
-        "date": "2028-02-16",
-        "abstractDate": "2028-02-11",
+        "date": "2028-02-08",
+        "abstractDate": "2028-02-02",
         "comment": ""
       }
     ],
@@ -41126,7 +41148,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "pods28",
@@ -41520,21 +41542,21 @@
     "projectedFrom": 2026
   },
   {
-    "id": "qrs26-2028p",
+    "id": "qrs27-2028p",
     "title": "QRS",
     "description": "IEEE International Conference on Software Quality, Reliability and Security",
     "category": "SE",
     "rank": "C",
     "year": 2028,
-    "link": "https://qrs26.techconf.org/",
+    "link": "https://qrs27.techconf.org/",
     "timezone": "AoE",
-    "conferenceDate": "July 22-25, 2028",
-    "conferenceStart": "2028-07-22",
-    "place": "University of Florence, Florence, Italy",
+    "conferenceDate": "July 20-22, 2028",
+    "conferenceStart": "2028-07-20",
+    "place": "Paris, France",
     "timeline": [
       {
-        "date": "2028-04-22",
-        "abstractDate": "2028-04-08",
+        "date": "2028-04-20",
+        "abstractDate": "2028-04-06",
         "comment": ""
       }
     ],
@@ -41565,7 +41587,7 @@
       }
     ],
     "projected": true,
-    "projectedFrom": 2026
+    "projectedFrom": 2027
   },
   {
     "id": "raid26-2028p",
@@ -45738,14 +45760,9 @@
         "comment": "Schedule for TCHES Volume 2027/2"
       },
       {
-        "date": "2029-01-15",
+        "date": "2029-02-15",
         "abstractDate": "",
-        "comment": "Schedule for TCHES Volume 2027/3"
-      },
-      {
-        "date": "2029-04-15",
-        "abstractDate": "",
-        "comment": "Schedule for TCHES Volume 2027/4"
+        "comment": "Schedule for TCHES Volume 2027/3 (final regular issue; Issue 4 submission cancelled; other dates tentative)"
       }
     ],
     "acceptRates": [
@@ -46342,6 +46359,42 @@
         "rate": 25.8,
         "submitted": 9155,
         "accepted": 2359
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "cloud27-2029p",
+    "title": "Cloud",
+    "description": "IEEE International Conference on Cloud Computing",
+    "category": "MX",
+    "rank": "C",
+    "year": 2029,
+    "link": "https://services.conferences.computer.org/2027/cloud-2027/",
+    "timezone": "AoE",
+    "conferenceDate": "July 5-9, 2029",
+    "conferenceStart": "2029-07-05",
+    "place": "Abu Dhabi, UAE",
+    "timeline": [
+      {
+        "date": "2029-03-03",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2022,
+        "rate": 22.4,
+        "submitted": 192,
+        "accepted": 43
+      },
+      {
+        "year": 2021,
+        "rate": 23.8,
+        "submitted": 105,
+        "accepted": 25
       }
     ],
     "projected": true,
@@ -49712,6 +49765,54 @@
     "projectedFrom": 2027
   },
   {
+    "id": "icws27-2029p",
+    "title": "ICWS",
+    "description": "IEEE International Conference on Web Services (Research Track)",
+    "category": "SE",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://services.conferences.computer.org/2027/icws-2027/",
+    "timezone": "AoE",
+    "conferenceDate": "July 5-9, 2029",
+    "conferenceStart": "2029-07-05",
+    "place": "Abu Dhabi, UAE",
+    "timeline": [
+      {
+        "date": "2029-03-03",
+        "abstractDate": "",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2025,
+        "rate": 18.5,
+        "submitted": 346,
+        "accepted": 64
+      },
+      {
+        "year": 2024,
+        "rate": 19.6,
+        "submitted": 409,
+        "accepted": 80
+      },
+      {
+        "year": 2023,
+        "rate": 19.8,
+        "submitted": 268,
+        "accepted": 53
+      },
+      {
+        "year": 2022,
+        "rate": 12.4,
+        "submitted": 170,
+        "accepted": 21
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
     "id": "icwsm2027-2029p",
     "title": "ICWSM",
     "description": "The International AAAI Conference on Web and Social Media",
@@ -52071,6 +52172,36 @@
     "projectedFrom": 2027
   },
   {
+    "id": "podc27-2029p",
+    "title": "PODC",
+    "description": "ACM Symposium on Principles of Distributed Computing",
+    "category": "DS",
+    "rank": "B",
+    "year": 2029,
+    "link": "https://www.podc.org/podc2027/",
+    "timezone": "AoE",
+    "conferenceDate": "June 21-25, 2029",
+    "conferenceStart": "2029-06-21",
+    "place": "Reykjavik University, Reykjavik, Iceland",
+    "timeline": [
+      {
+        "date": "2029-02-08",
+        "abstractDate": "2029-02-02",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2021,
+        "rate": 25.6,
+        "submitted": 172,
+        "accepted": 44
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
     "id": "pods28-2029p",
     "title": "PODS",
     "description": "ACM Symposium on Principles of Database Systems",
@@ -52309,6 +52440,54 @@
         "rate": 9.5,
         "submitted": 158,
         "accepted": 15
+      }
+    ],
+    "projected": true,
+    "projectedFrom": 2027
+  },
+  {
+    "id": "qrs27-2029p",
+    "title": "QRS",
+    "description": "IEEE International Conference on Software Quality, Reliability and Security",
+    "category": "SE",
+    "rank": "C",
+    "year": 2029,
+    "link": "https://qrs27.techconf.org/",
+    "timezone": "AoE",
+    "conferenceDate": "July 20-22, 2029",
+    "conferenceStart": "2029-07-20",
+    "place": "Paris, France",
+    "timeline": [
+      {
+        "date": "2029-04-20",
+        "abstractDate": "2029-04-06",
+        "comment": ""
+      }
+    ],
+    "acceptRates": [
+      {
+        "year": 2026,
+        "rate": 25.5,
+        "submitted": 278,
+        "accepted": 71
+      },
+      {
+        "year": 2025,
+        "rate": 24.2,
+        "submitted": 269,
+        "accepted": 65
+      },
+      {
+        "year": 2024,
+        "rate": 26.5,
+        "submitted": 189,
+        "accepted": 50
+      },
+      {
+        "year": 2023,
+        "rate": 23.5,
+        "submitted": 230,
+        "accepted": 54
       }
     ],
     "projected": true,
