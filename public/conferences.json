@@ -1179,24 +1179,18 @@
     ]
   },
   {
-    "id": "assets26-2027p",
+    "id": "assets27",
     "title": "ASSETS",
     "description": "ACM SIGACCESS Conference on Computers and Accessibility",
     "category": "HI",
     "rank": "C",
     "year": 2027,
-    "link": "https://assets26.sigaccess.org/",
+    "link": "https://assets27.sigaccess.org/",
     "timezone": "AoE",
-    "conferenceDate": "October 25-28, 2027",
-    "conferenceStart": "2027-10-25",
-    "place": "Porto, Portugal",
-    "timeline": [
-      {
-        "date": "2027-04-22",
-        "abstractDate": "",
-        "comment": ""
-      }
-    ],
+    "conferenceDate": "October 24-27, 2027",
+    "conferenceStart": "2027-10-24",
+    "place": "Tokyo, Japan",
+    "timeline": [],
     "acceptRates": [
       {
         "year": 2025,
@@ -1216,9 +1210,7 @@
         "submitted": 124,
         "accepted": 36
       }
-    ],
-    "projected": true,
-    "projectedFrom": 2026
+    ]
   },
   {
     "id": "ats2026-2027p",
